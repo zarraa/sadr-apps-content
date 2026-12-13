@@ -1,683 +1,766 @@
 {
  "schema": 1,
  "app": "muqtada-library",
- "updatedAt": "2026-12-13T06:35:41.290Z",
+ "updatedAt": "2026-12-13T07:24:20.128Z",
  "hero": null,
  "gallery": [
   {
-   "file": "gallery/001-mxlgyg0g.webp",
-   "thumb": "gallery/001-mxlgyg0g.thumb.webp",
+   "file": "gallery/001-mxlioyxq.webp",
+   "thumb": "gallery/001-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/002-mxlgyg0g.webp",
-   "thumb": "gallery/002-mxlgyg0g.thumb.webp",
+   "file": "gallery/002-mxlioyxq.webp",
+   "thumb": "gallery/002-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/003-mxlgyg0g.webp",
-   "thumb": "gallery/003-mxlgyg0g.thumb.webp",
+   "file": "gallery/003-mxlioyxq.webp",
+   "thumb": "gallery/003-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/004-mxlgyg0g.webp",
-   "thumb": "gallery/004-mxlgyg0g.thumb.webp",
+   "file": "gallery/004-mxlioyxq.webp",
+   "thumb": "gallery/004-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/005-mxlgyg0g.webp",
-   "thumb": "gallery/005-mxlgyg0g.thumb.webp",
+   "file": "gallery/005-mxlioyxq.webp",
+   "thumb": "gallery/005-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/006-mxlgyg0g.webp",
-   "thumb": "gallery/006-mxlgyg0g.thumb.webp",
+   "file": "gallery/006-mxlioyxq.webp",
+   "thumb": "gallery/006-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/007-mxlgyg0g.webp",
-   "thumb": "gallery/007-mxlgyg0g.thumb.webp",
+   "file": "gallery/007-mxlioyxq.webp",
+   "thumb": "gallery/007-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/008-mxlgyg0g.webp",
-   "thumb": "gallery/008-mxlgyg0g.thumb.webp",
+   "file": "gallery/008-mxlioyxq.webp",
+   "thumb": "gallery/008-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/009-mxlgyg0g.webp",
-   "thumb": "gallery/009-mxlgyg0g.thumb.webp",
+   "file": "gallery/009-mxlioyxq.webp",
+   "thumb": "gallery/009-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/010-mxlgyg0g.webp",
-   "thumb": "gallery/010-mxlgyg0g.thumb.webp",
+   "file": "gallery/010-mxlioyxq.webp",
+   "thumb": "gallery/010-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/011-mxlgyg0g.webp",
-   "thumb": "gallery/011-mxlgyg0g.thumb.webp",
+   "file": "gallery/011-mxlioyxq.webp",
+   "thumb": "gallery/011-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/012-mxlgyg0g.webp",
-   "thumb": "gallery/012-mxlgyg0g.thumb.webp",
+   "file": "gallery/012-mxlioyxq.webp",
+   "thumb": "gallery/012-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/013-mxlgyg0g.webp",
-   "thumb": "gallery/013-mxlgyg0g.thumb.webp",
+   "file": "gallery/013-mxlioyxq.webp",
+   "thumb": "gallery/013-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/014-mxlgyg0g.webp",
-   "thumb": "gallery/014-mxlgyg0g.thumb.webp",
+   "file": "gallery/014-mxlioyxq.webp",
+   "thumb": "gallery/014-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/015-mxlgyg0g.webp",
-   "thumb": "gallery/015-mxlgyg0g.thumb.webp",
+   "file": "gallery/015-mxlioyxq.webp",
+   "thumb": "gallery/015-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/016-mxlgyg0g.webp",
-   "thumb": "gallery/016-mxlgyg0g.thumb.webp",
+   "file": "gallery/016-mxlioyxq.webp",
+   "thumb": "gallery/016-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/017-mxlgyg0g.webp",
-   "thumb": "gallery/017-mxlgyg0g.thumb.webp",
+   "file": "gallery/017-mxlioyxq.webp",
+   "thumb": "gallery/017-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/018-mxlgyg0g.webp",
-   "thumb": "gallery/018-mxlgyg0g.thumb.webp",
+   "file": "gallery/018-mxlioyxq.webp",
+   "thumb": "gallery/018-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/019-mxlgyg0g.webp",
-   "thumb": "gallery/019-mxlgyg0g.thumb.webp",
+   "file": "gallery/019-mxlioyxq.webp",
+   "thumb": "gallery/019-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/020-mxlgyg0g.webp",
-   "thumb": "gallery/020-mxlgyg0g.thumb.webp",
+   "file": "gallery/020-mxlioyxq.webp",
+   "thumb": "gallery/020-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/021-mxlgyg0g.webp",
-   "thumb": "gallery/021-mxlgyg0g.thumb.webp",
+   "file": "gallery/021-mxlioyxq.webp",
+   "thumb": "gallery/021-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/022-mxlgyg0g.webp",
-   "thumb": "gallery/022-mxlgyg0g.thumb.webp",
+   "file": "gallery/022-mxlioyxq.webp",
+   "thumb": "gallery/022-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/023-mxlgyg0g.webp",
-   "thumb": "gallery/023-mxlgyg0g.thumb.webp",
+   "file": "gallery/023-mxlioyxq.webp",
+   "thumb": "gallery/023-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/024-mxlgyg0g.webp",
-   "thumb": "gallery/024-mxlgyg0g.thumb.webp",
+   "file": "gallery/024-mxlioyxq.webp",
+   "thumb": "gallery/024-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/025-mxlgyg0g.webp",
-   "thumb": "gallery/025-mxlgyg0g.thumb.webp",
+   "file": "gallery/025-mxlioyxq.webp",
+   "thumb": "gallery/025-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/026-mxlgyg0g.webp",
-   "thumb": "gallery/026-mxlgyg0g.thumb.webp",
+   "file": "gallery/026-mxlioyxq.webp",
+   "thumb": "gallery/026-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/027-mxlgyg0g.webp",
-   "thumb": "gallery/027-mxlgyg0g.thumb.webp",
+   "file": "gallery/027-mxlioyxq.webp",
+   "thumb": "gallery/027-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/028-mxlgyg0g.webp",
-   "thumb": "gallery/028-mxlgyg0g.thumb.webp",
+   "file": "gallery/028-mxlioyxq.webp",
+   "thumb": "gallery/028-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/029-mxlgyg0g.webp",
-   "thumb": "gallery/029-mxlgyg0g.thumb.webp",
+   "file": "gallery/029-mxlioyxq.webp",
+   "thumb": "gallery/029-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/030-mxlgyg0g.webp",
-   "thumb": "gallery/030-mxlgyg0g.thumb.webp",
+   "file": "gallery/030-mxlioyxq.webp",
+   "thumb": "gallery/030-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/031-mxlgyg0g.webp",
-   "thumb": "gallery/031-mxlgyg0g.thumb.webp",
+   "file": "gallery/031-mxlioyxq.webp",
+   "thumb": "gallery/031-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/032-mxlgyg0g.webp",
-   "thumb": "gallery/032-mxlgyg0g.thumb.webp",
+   "file": "gallery/032-mxlioyxq.webp",
+   "thumb": "gallery/032-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/033-mxlgyg0g.webp",
-   "thumb": "gallery/033-mxlgyg0g.thumb.webp",
+   "file": "gallery/033-mxlioyxq.webp",
+   "thumb": "gallery/033-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/034-mxlgyg0g.webp",
-   "thumb": "gallery/034-mxlgyg0g.thumb.webp",
+   "file": "gallery/034-mxlioyxq.webp",
+   "thumb": "gallery/034-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/035-mxlgyg0g.webp",
-   "thumb": "gallery/035-mxlgyg0g.thumb.webp",
+   "file": "gallery/035-mxlioyxq.webp",
+   "thumb": "gallery/035-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/036-mxlgyg0g.webp",
-   "thumb": "gallery/036-mxlgyg0g.thumb.webp",
+   "file": "gallery/036-mxlioyxq.webp",
+   "thumb": "gallery/036-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/037-mxlgyg0g.webp",
-   "thumb": "gallery/037-mxlgyg0g.thumb.webp",
+   "file": "gallery/037-mxlioyxq.webp",
+   "thumb": "gallery/037-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/038-mxlgyg0g.webp",
-   "thumb": "gallery/038-mxlgyg0g.thumb.webp",
+   "file": "gallery/038-mxlioyxq.webp",
+   "thumb": "gallery/038-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/039-mxlgyg0g.webp",
-   "thumb": "gallery/039-mxlgyg0g.thumb.webp",
+   "file": "gallery/039-mxlioyxq.webp",
+   "thumb": "gallery/039-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/040-mxlgyg0g.webp",
-   "thumb": "gallery/040-mxlgyg0g.thumb.webp",
+   "file": "gallery/040-mxlioyxq.webp",
+   "thumb": "gallery/040-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/041-mxlgyg0g.webp",
-   "thumb": "gallery/041-mxlgyg0g.thumb.webp",
+   "file": "gallery/041-mxlioyxq.webp",
+   "thumb": "gallery/041-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/042-mxlgyg0g.webp",
-   "thumb": "gallery/042-mxlgyg0g.thumb.webp",
+   "file": "gallery/042-mxlioyxq.webp",
+   "thumb": "gallery/042-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/043-mxlgyg0g.webp",
-   "thumb": "gallery/043-mxlgyg0g.thumb.webp",
+   "file": "gallery/043-mxlioyxq.webp",
+   "thumb": "gallery/043-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/044-mxlgyg0g.webp",
-   "thumb": "gallery/044-mxlgyg0g.thumb.webp",
+   "file": "gallery/044-mxlioyxq.webp",
+   "thumb": "gallery/044-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/045-mxlgyg0g.webp",
-   "thumb": "gallery/045-mxlgyg0g.thumb.webp",
+   "file": "gallery/045-mxlioyxq.webp",
+   "thumb": "gallery/045-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/046-mxlgyg0g.webp",
-   "thumb": "gallery/046-mxlgyg0g.thumb.webp",
+   "file": "gallery/046-mxlioyxq.webp",
+   "thumb": "gallery/046-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/047-mxlgyg0g.webp",
-   "thumb": "gallery/047-mxlgyg0g.thumb.webp",
+   "file": "gallery/047-mxlioyxq.webp",
+   "thumb": "gallery/047-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/048-mxlgyg0g.webp",
-   "thumb": "gallery/048-mxlgyg0g.thumb.webp",
+   "file": "gallery/048-mxlioyxq.webp",
+   "thumb": "gallery/048-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/049-mxlgyg0g.webp",
-   "thumb": "gallery/049-mxlgyg0g.thumb.webp",
+   "file": "gallery/049-mxlioyxq.webp",
+   "thumb": "gallery/049-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/050-mxlgyg0g.webp",
-   "thumb": "gallery/050-mxlgyg0g.thumb.webp",
+   "file": "gallery/050-mxlioyxq.webp",
+   "thumb": "gallery/050-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/051-mxlgyg0g.webp",
-   "thumb": "gallery/051-mxlgyg0g.thumb.webp",
+   "file": "gallery/051-mxlioyxq.webp",
+   "thumb": "gallery/051-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/052-mxlgyg0g.webp",
-   "thumb": "gallery/052-mxlgyg0g.thumb.webp",
+   "file": "gallery/052-mxlioyxq.webp",
+   "thumb": "gallery/052-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/053-mxlgyg0g.webp",
-   "thumb": "gallery/053-mxlgyg0g.thumb.webp",
+   "file": "gallery/053-mxlioyxq.webp",
+   "thumb": "gallery/053-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/054-mxlgyg0g.webp",
-   "thumb": "gallery/054-mxlgyg0g.thumb.webp",
+   "file": "gallery/054-mxlioyxq.webp",
+   "thumb": "gallery/054-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/055-mxlgyg0g.webp",
-   "thumb": "gallery/055-mxlgyg0g.thumb.webp",
+   "file": "gallery/055-mxlioyxq.webp",
+   "thumb": "gallery/055-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/056-mxlgyg0g.webp",
-   "thumb": "gallery/056-mxlgyg0g.thumb.webp",
+   "file": "gallery/056-mxlioyxq.webp",
+   "thumb": "gallery/056-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/057-mxlgyg0g.webp",
-   "thumb": "gallery/057-mxlgyg0g.thumb.webp",
+   "file": "gallery/057-mxlioyxq.webp",
+   "thumb": "gallery/057-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/058-mxlgyg0g.webp",
-   "thumb": "gallery/058-mxlgyg0g.thumb.webp",
+   "file": "gallery/058-mxlioyxq.webp",
+   "thumb": "gallery/058-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/059-mxlgyg0g.webp",
-   "thumb": "gallery/059-mxlgyg0g.thumb.webp",
+   "file": "gallery/059-mxlioyxq.webp",
+   "thumb": "gallery/059-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/060-mxlgyg0g.webp",
-   "thumb": "gallery/060-mxlgyg0g.thumb.webp",
+   "file": "gallery/060-mxlioyxq.webp",
+   "thumb": "gallery/060-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/061-mxlgyg0g.webp",
-   "thumb": "gallery/061-mxlgyg0g.thumb.webp",
+   "file": "gallery/061-mxlioyxq.webp",
+   "thumb": "gallery/061-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/062-mxlgyg0g.webp",
-   "thumb": "gallery/062-mxlgyg0g.thumb.webp",
+   "file": "gallery/062-mxlioyxq.webp",
+   "thumb": "gallery/062-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/063-mxlgyg0g.webp",
-   "thumb": "gallery/063-mxlgyg0g.thumb.webp",
+   "file": "gallery/063-mxlioyxq.webp",
+   "thumb": "gallery/063-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/064-mxlgyg0g.webp",
-   "thumb": "gallery/064-mxlgyg0g.thumb.webp",
+   "file": "gallery/064-mxlioyxq.webp",
+   "thumb": "gallery/064-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/065-mxlgyg0g.webp",
-   "thumb": "gallery/065-mxlgyg0g.thumb.webp",
+   "file": "gallery/065-mxlioyxq.webp",
+   "thumb": "gallery/065-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/066-mxlgyg0g.webp",
-   "thumb": "gallery/066-mxlgyg0g.thumb.webp",
+   "file": "gallery/066-mxlioyxq.webp",
+   "thumb": "gallery/066-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/067-mxlgyg0g.webp",
-   "thumb": "gallery/067-mxlgyg0g.thumb.webp",
+   "file": "gallery/067-mxlioyxq.webp",
+   "thumb": "gallery/067-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/068-mxlgyg0g.webp",
-   "thumb": "gallery/068-mxlgyg0g.thumb.webp",
+   "file": "gallery/068-mxlioyxq.webp",
+   "thumb": "gallery/068-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/069-mxlgyg0g.webp",
-   "thumb": "gallery/069-mxlgyg0g.thumb.webp",
+   "file": "gallery/069-mxlioyxq.webp",
+   "thumb": "gallery/069-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/070-mxlgyg0g.webp",
-   "thumb": "gallery/070-mxlgyg0g.thumb.webp",
+   "file": "gallery/070-mxlioyxq.webp",
+   "thumb": "gallery/070-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/071-mxlgyg0g.webp",
-   "thumb": "gallery/071-mxlgyg0g.thumb.webp",
+   "file": "gallery/071-mxlioyxq.webp",
+   "thumb": "gallery/071-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/072-mxlgyg0g.webp",
-   "thumb": "gallery/072-mxlgyg0g.thumb.webp",
+   "file": "gallery/072-mxlioyxq.webp",
+   "thumb": "gallery/072-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/073-mxlgyg0g.webp",
-   "thumb": "gallery/073-mxlgyg0g.thumb.webp",
+   "file": "gallery/073-mxlioyxq.webp",
+   "thumb": "gallery/073-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/074-mxlgyg0g.webp",
-   "thumb": "gallery/074-mxlgyg0g.thumb.webp",
+   "file": "gallery/074-mxlioyxq.webp",
+   "thumb": "gallery/074-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/075-mxlgyg0g.webp",
-   "thumb": "gallery/075-mxlgyg0g.thumb.webp",
+   "file": "gallery/075-mxlioyxq.webp",
+   "thumb": "gallery/075-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/076-mxlgyg0g.webp",
-   "thumb": "gallery/076-mxlgyg0g.thumb.webp",
+   "file": "gallery/076-mxlioyxq.webp",
+   "thumb": "gallery/076-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/077-mxlgyg0g.webp",
-   "thumb": "gallery/077-mxlgyg0g.thumb.webp",
+   "file": "gallery/077-mxlioyxq.webp",
+   "thumb": "gallery/077-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/078-mxlgyg0g.webp",
-   "thumb": "gallery/078-mxlgyg0g.thumb.webp",
+   "file": "gallery/078-mxlioyxq.webp",
+   "thumb": "gallery/078-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/079-mxlgyg0g.webp",
-   "thumb": "gallery/079-mxlgyg0g.thumb.webp",
+   "file": "gallery/079-mxlioyxq.webp",
+   "thumb": "gallery/079-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/080-mxlgyg0g.webp",
-   "thumb": "gallery/080-mxlgyg0g.thumb.webp",
+   "file": "gallery/080-mxlioyxq.webp",
+   "thumb": "gallery/080-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/081-mxlgyg0g.webp",
-   "thumb": "gallery/081-mxlgyg0g.thumb.webp",
+   "file": "gallery/081-mxlioyxq.webp",
+   "thumb": "gallery/081-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/082-mxlgyg0g.webp",
-   "thumb": "gallery/082-mxlgyg0g.thumb.webp",
+   "file": "gallery/082-mxlioyxq.webp",
+   "thumb": "gallery/082-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/083-mxlgyg0g.webp",
-   "thumb": "gallery/083-mxlgyg0g.thumb.webp",
+   "file": "gallery/083-mxlioyxq.webp",
+   "thumb": "gallery/083-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/084-mxlgyg0g.webp",
-   "thumb": "gallery/084-mxlgyg0g.thumb.webp",
+   "file": "gallery/084-mxlioyxq.webp",
+   "thumb": "gallery/084-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/085-mxlgyg0g.webp",
-   "thumb": "gallery/085-mxlgyg0g.thumb.webp",
+   "file": "gallery/085-mxlioyxq.webp",
+   "thumb": "gallery/085-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/086-mxlgyg0g.webp",
-   "thumb": "gallery/086-mxlgyg0g.thumb.webp",
+   "file": "gallery/086-mxlioyxq.webp",
+   "thumb": "gallery/086-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/087-mxlgyg0g.webp",
-   "thumb": "gallery/087-mxlgyg0g.thumb.webp",
+   "file": "gallery/087-mxlioyxq.webp",
+   "thumb": "gallery/087-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/088-mxlgyg0g.webp",
-   "thumb": "gallery/088-mxlgyg0g.thumb.webp",
+   "file": "gallery/088-mxlioyxq.webp",
+   "thumb": "gallery/088-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/089-mxlgyg0g.webp",
-   "thumb": "gallery/089-mxlgyg0g.thumb.webp",
+   "file": "gallery/089-mxlioyxq.webp",
+   "thumb": "gallery/089-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/090-mxlgyg0g.webp",
-   "thumb": "gallery/090-mxlgyg0g.thumb.webp",
+   "file": "gallery/090-mxlioyxq.webp",
+   "thumb": "gallery/090-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/091-mxlgyg0g.webp",
-   "thumb": "gallery/091-mxlgyg0g.thumb.webp",
+   "file": "gallery/091-mxlioyxq.webp",
+   "thumb": "gallery/091-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/092-mxlgyg0g.webp",
-   "thumb": "gallery/092-mxlgyg0g.thumb.webp",
+   "file": "gallery/092-mxlioyxq.webp",
+   "thumb": "gallery/092-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/093-mxlgyg0g.webp",
-   "thumb": "gallery/093-mxlgyg0g.thumb.webp",
+   "file": "gallery/093-mxlioyxq.webp",
+   "thumb": "gallery/093-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/094-mxlgyg0g.webp",
-   "thumb": "gallery/094-mxlgyg0g.thumb.webp",
+   "file": "gallery/094-mxlioyxq.webp",
+   "thumb": "gallery/094-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/095-mxlgyg0g.webp",
-   "thumb": "gallery/095-mxlgyg0g.thumb.webp",
+   "file": "gallery/095-mxlioyxq.webp",
+   "thumb": "gallery/095-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   },
   {
-   "file": "gallery/096-mxlgyg0g.webp",
-   "thumb": "gallery/096-mxlgyg0g.thumb.webp",
+   "file": "gallery/096-mxlioyxq.webp",
+   "thumb": "gallery/096-mxlioyxq.thumb.webp",
    "title": "",
    "source": "",
    "sourceUrl": ""
   }
  ],
  "items": [
+  {
+   "id": "auto-2026-12-02-islah-yantasir",
+   "type": "statement",
+   "title": "السيد الصدر بخط يده: العراق يقرر والشعب يدعم والإصلاح ينتصر",
+   "date": "2026-12-02",
+   "topics": [
+    "الإصلاح"
+   ],
+   "summary": "نشر السيد مقتدى الصدر تدوينة بخط يده وتوقيعه كتب فيها: «العراق يقرر، الشعب يدعم، والإصلاح ينتصر».",
+   "source": {
+    "name": "وكالة بغداد اليوم",
+    "url": "https://baghdadtoday.news/307707-.html"
+   },
+   "status": "verified",
+   "offlineAllowed": false
+  },
+  {
+   "id": "auto-2026-12-04-min-aliraq-ila-lubnan",
+   "type": "statement",
+   "title": "«من العراق إلى لبنان»: دعوة إلى الحوار وتغليب الحكمة",
+   "date": "2026-12-04",
+   "topics": [
+    "لبنان"
+   ],
+   "summary": "في تدوينة على منصة إكس، دعا السيد الصدر الأطراف اللبنانية إلى تغليب الحكمة والبدء بحوار جاد يحفظ للدولة هيبتها وللمقاومة سمعتها، معتبرًا أن ما يجري في بيروت «يُفرح العدو ويُحزن الصديق».",
+   "source": {
+    "name": "السومرية نيوز",
+    "url": "https://www.alsumaria.tv/news/politics/583070/"
+   },
+   "status": "verified",
+   "offlineAllowed": false
+  },
+  {
+   "id": "auto-2026-12-04-shukr-baad-aljumua",
+   "type": "statement",
+   "title": "شكر السيد الصدر بعد صلاة الجمعة الموحدة",
+   "date": "2026-12-04",
+   "topics": [
+    "صلاة الجمعة الموحدة"
+   ],
+   "summary": "بعد انتهاء صلاة الجمعة الموحدة، شكر السيد الصدر المشاركين وأشاد بحضور إخوته من السنة الذين لبّوا النداء، وشكر القوات الأمنية على حماية الجمع، وقائد القوات المسلحة الذي حضر وعاهد على الاستمرار بالإصلاح.",
+   "source": {
+    "name": "شبكة 964",
+    "url": "https://964media.com/743213/"
+   },
+   "status": "verified",
+   "offlineAllowed": false
+  },
+  {
+   "id": "auto-2026-12-03-la-makan-lilfasidin",
+   "type": "statement",
+   "title": "«لا مكان للفاسدين في جمعتنا الموحدة»",
+   "date": "2026-12-03",
+   "topics": [
+    "صلاة الجمعة الموحدة",
+    "الإصلاح"
+   ],
+   "summary": "قبيل إقامة صلاة الجمعة الموحدة في ساحة التحرير ببغداد، نشر صالح محمد العراقي رسالة كتبها السيد الصدر بخط يده جاء فيها: «لا مكان للفاسدين في جمعتنا الموحدة».",
+   "source": {
+    "name": "شبكة 964",
+    "url": "https://964media.com/743026/"
+   },
+   "status": "verified",
+   "offlineAllowed": false
+  },
+  {
+   "id": "auto-2026-12-04-khutbat-tahrir",
+   "type": "speech",
+   "title": "خطبة صلاة الجمعة الموحدة في ساحة التحرير",
+   "date": "2026-12-04",
+   "topics": [
+    "صلاة الجمعة الموحدة",
+    "الإصلاح",
+    "حصر السلاح"
+   ],
+   "summary": "في خطبة الصلاة الموحدة بساحة التحرير، دعا السيد الصدر القضاء العراقي إلى مساندة السلطتين التشريعية والتنفيذية في الإصلاحات، وحذّر من مجاملة الفاسدين، وشدد على حصر السلاح وبناء عراق ذي سيادة «بلا تهريب ولا تشريق ولا تغريب».",
+   "source": {
+    "name": "شبكة 964",
+    "url": "https://964media.com/743194/"
+   },
+   "status": "verified",
+   "offlineAllowed": false
+  },
   {
    "type": "speech",
    "title": "الخطبة الخامسة عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
