@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "muqtada-library",
-  "updatedAt": "2026-12-13T08:25:22.530775Z",
+  "updatedAt": "2026-12-13T09:14:16.089724Z",
   "hero": null,
   "gallery": [
     {
@@ -679,16 +679,6 @@
   ],
   "items": [
     {
-      "id": "test-notify-20261213-b",
-      "type": "statement",
-      "title": "خبر تجريبي ثانٍ لاختبار الإشعارات",
-      "date": "2026-12-13",
-      "topics": [],
-      "summary": "هذا خبر تجريبي لاختبار الإشعارات وسيُحذف بعد دقائق.",
-      "summaryIsEditorial": true,
-      "status": "verified"
-    },
-    {
       "id": "auto-2026-12-06-tweet-2129657816",
       "type": "statement",
       "title": "تغريدة وزير القائد صالح محمد العراقي — 6 كانون الأول 2026",
@@ -1020,5 +1010,8 @@
       "reference": ""
     }
   ],
-  "removed": []
+  "removed": [
+    "test-notify-20261213",
+    "test-notify-20261213-b"
+  ]
 }
