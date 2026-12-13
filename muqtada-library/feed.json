@@ -1,999 +1,1014 @@
 {
- "schema": 1,
- "app": "muqtada-library",
- "updatedAt": "2026-12-13T07:24:20.128Z",
- "hero": null,
- "gallery": [
-  {
-   "file": "gallery/001-mxlioyxq.webp",
-   "thumb": "gallery/001-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/002-mxlioyxq.webp",
-   "thumb": "gallery/002-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/003-mxlioyxq.webp",
-   "thumb": "gallery/003-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/004-mxlioyxq.webp",
-   "thumb": "gallery/004-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/005-mxlioyxq.webp",
-   "thumb": "gallery/005-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/006-mxlioyxq.webp",
-   "thumb": "gallery/006-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/007-mxlioyxq.webp",
-   "thumb": "gallery/007-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/008-mxlioyxq.webp",
-   "thumb": "gallery/008-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/009-mxlioyxq.webp",
-   "thumb": "gallery/009-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/010-mxlioyxq.webp",
-   "thumb": "gallery/010-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/011-mxlioyxq.webp",
-   "thumb": "gallery/011-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/012-mxlioyxq.webp",
-   "thumb": "gallery/012-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/013-mxlioyxq.webp",
-   "thumb": "gallery/013-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/014-mxlioyxq.webp",
-   "thumb": "gallery/014-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/015-mxlioyxq.webp",
-   "thumb": "gallery/015-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/016-mxlioyxq.webp",
-   "thumb": "gallery/016-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/017-mxlioyxq.webp",
-   "thumb": "gallery/017-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/018-mxlioyxq.webp",
-   "thumb": "gallery/018-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/019-mxlioyxq.webp",
-   "thumb": "gallery/019-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/020-mxlioyxq.webp",
-   "thumb": "gallery/020-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/021-mxlioyxq.webp",
-   "thumb": "gallery/021-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/022-mxlioyxq.webp",
-   "thumb": "gallery/022-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/023-mxlioyxq.webp",
-   "thumb": "gallery/023-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/024-mxlioyxq.webp",
-   "thumb": "gallery/024-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/025-mxlioyxq.webp",
-   "thumb": "gallery/025-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/026-mxlioyxq.webp",
-   "thumb": "gallery/026-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/027-mxlioyxq.webp",
-   "thumb": "gallery/027-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/028-mxlioyxq.webp",
-   "thumb": "gallery/028-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/029-mxlioyxq.webp",
-   "thumb": "gallery/029-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/030-mxlioyxq.webp",
-   "thumb": "gallery/030-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/031-mxlioyxq.webp",
-   "thumb": "gallery/031-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/032-mxlioyxq.webp",
-   "thumb": "gallery/032-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/033-mxlioyxq.webp",
-   "thumb": "gallery/033-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/034-mxlioyxq.webp",
-   "thumb": "gallery/034-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/035-mxlioyxq.webp",
-   "thumb": "gallery/035-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/036-mxlioyxq.webp",
-   "thumb": "gallery/036-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/037-mxlioyxq.webp",
-   "thumb": "gallery/037-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/038-mxlioyxq.webp",
-   "thumb": "gallery/038-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/039-mxlioyxq.webp",
-   "thumb": "gallery/039-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/040-mxlioyxq.webp",
-   "thumb": "gallery/040-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/041-mxlioyxq.webp",
-   "thumb": "gallery/041-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/042-mxlioyxq.webp",
-   "thumb": "gallery/042-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/043-mxlioyxq.webp",
-   "thumb": "gallery/043-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/044-mxlioyxq.webp",
-   "thumb": "gallery/044-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/045-mxlioyxq.webp",
-   "thumb": "gallery/045-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/046-mxlioyxq.webp",
-   "thumb": "gallery/046-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/047-mxlioyxq.webp",
-   "thumb": "gallery/047-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/048-mxlioyxq.webp",
-   "thumb": "gallery/048-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/049-mxlioyxq.webp",
-   "thumb": "gallery/049-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/050-mxlioyxq.webp",
-   "thumb": "gallery/050-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/051-mxlioyxq.webp",
-   "thumb": "gallery/051-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/052-mxlioyxq.webp",
-   "thumb": "gallery/052-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/053-mxlioyxq.webp",
-   "thumb": "gallery/053-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/054-mxlioyxq.webp",
-   "thumb": "gallery/054-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/055-mxlioyxq.webp",
-   "thumb": "gallery/055-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/056-mxlioyxq.webp",
-   "thumb": "gallery/056-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/057-mxlioyxq.webp",
-   "thumb": "gallery/057-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/058-mxlioyxq.webp",
-   "thumb": "gallery/058-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/059-mxlioyxq.webp",
-   "thumb": "gallery/059-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/060-mxlioyxq.webp",
-   "thumb": "gallery/060-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/061-mxlioyxq.webp",
-   "thumb": "gallery/061-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/062-mxlioyxq.webp",
-   "thumb": "gallery/062-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/063-mxlioyxq.webp",
-   "thumb": "gallery/063-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/064-mxlioyxq.webp",
-   "thumb": "gallery/064-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/065-mxlioyxq.webp",
-   "thumb": "gallery/065-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/066-mxlioyxq.webp",
-   "thumb": "gallery/066-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/067-mxlioyxq.webp",
-   "thumb": "gallery/067-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/068-mxlioyxq.webp",
-   "thumb": "gallery/068-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/069-mxlioyxq.webp",
-   "thumb": "gallery/069-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/070-mxlioyxq.webp",
-   "thumb": "gallery/070-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/071-mxlioyxq.webp",
-   "thumb": "gallery/071-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/072-mxlioyxq.webp",
-   "thumb": "gallery/072-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/073-mxlioyxq.webp",
-   "thumb": "gallery/073-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/074-mxlioyxq.webp",
-   "thumb": "gallery/074-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/075-mxlioyxq.webp",
-   "thumb": "gallery/075-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/076-mxlioyxq.webp",
-   "thumb": "gallery/076-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/077-mxlioyxq.webp",
-   "thumb": "gallery/077-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/078-mxlioyxq.webp",
-   "thumb": "gallery/078-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/079-mxlioyxq.webp",
-   "thumb": "gallery/079-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/080-mxlioyxq.webp",
-   "thumb": "gallery/080-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/081-mxlioyxq.webp",
-   "thumb": "gallery/081-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/082-mxlioyxq.webp",
-   "thumb": "gallery/082-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/083-mxlioyxq.webp",
-   "thumb": "gallery/083-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/084-mxlioyxq.webp",
-   "thumb": "gallery/084-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/085-mxlioyxq.webp",
-   "thumb": "gallery/085-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/086-mxlioyxq.webp",
-   "thumb": "gallery/086-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/087-mxlioyxq.webp",
-   "thumb": "gallery/087-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/088-mxlioyxq.webp",
-   "thumb": "gallery/088-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/089-mxlioyxq.webp",
-   "thumb": "gallery/089-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/090-mxlioyxq.webp",
-   "thumb": "gallery/090-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/091-mxlioyxq.webp",
-   "thumb": "gallery/091-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/092-mxlioyxq.webp",
-   "thumb": "gallery/092-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/093-mxlioyxq.webp",
-   "thumb": "gallery/093-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/094-mxlioyxq.webp",
-   "thumb": "gallery/094-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/095-mxlioyxq.webp",
-   "thumb": "gallery/095-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  },
-  {
-   "file": "gallery/096-mxlioyxq.webp",
-   "thumb": "gallery/096-mxlioyxq.thumb.webp",
-   "title": "",
-   "source": "",
-   "sourceUrl": ""
-  }
- ],
- "items": [
-  {
-   "id": "auto-2026-12-02-islah-yantasir",
-   "type": "statement",
-   "title": "السيد الصدر بخط يده: العراق يقرر والشعب يدعم والإصلاح ينتصر",
-   "date": "2026-12-02",
-   "topics": [
-    "الإصلاح"
-   ],
-   "summary": "نشر السيد مقتدى الصدر تدوينة بخط يده وتوقيعه كتب فيها: «العراق يقرر، الشعب يدعم، والإصلاح ينتصر».",
-   "source": {
-    "name": "وكالة بغداد اليوم",
-    "url": "https://baghdadtoday.news/307707-.html"
-   },
-   "status": "verified",
-   "offlineAllowed": false
-  },
-  {
-   "id": "auto-2026-12-04-min-aliraq-ila-lubnan",
-   "type": "statement",
-   "title": "«من العراق إلى لبنان»: دعوة إلى الحوار وتغليب الحكمة",
-   "date": "2026-12-04",
-   "topics": [
-    "لبنان"
-   ],
-   "summary": "في تدوينة على منصة إكس، دعا السيد الصدر الأطراف اللبنانية إلى تغليب الحكمة والبدء بحوار جاد يحفظ للدولة هيبتها وللمقاومة سمعتها، معتبرًا أن ما يجري في بيروت «يُفرح العدو ويُحزن الصديق».",
-   "source": {
-    "name": "السومرية نيوز",
-    "url": "https://www.alsumaria.tv/news/politics/583070/"
-   },
-   "status": "verified",
-   "offlineAllowed": false
-  },
-  {
-   "id": "auto-2026-12-04-shukr-baad-aljumua",
-   "type": "statement",
-   "title": "شكر السيد الصدر بعد صلاة الجمعة الموحدة",
-   "date": "2026-12-04",
-   "topics": [
-    "صلاة الجمعة الموحدة"
-   ],
-   "summary": "بعد انتهاء صلاة الجمعة الموحدة، شكر السيد الصدر المشاركين وأشاد بحضور إخوته من السنة الذين لبّوا النداء، وشكر القوات الأمنية على حماية الجمع، وقائد القوات المسلحة الذي حضر وعاهد على الاستمرار بالإصلاح.",
-   "source": {
-    "name": "شبكة 964",
-    "url": "https://964media.com/743213/"
-   },
-   "status": "verified",
-   "offlineAllowed": false
-  },
-  {
-   "id": "auto-2026-12-03-la-makan-lilfasidin",
-   "type": "statement",
-   "title": "«لا مكان للفاسدين في جمعتنا الموحدة»",
-   "date": "2026-12-03",
-   "topics": [
-    "صلاة الجمعة الموحدة",
-    "الإصلاح"
-   ],
-   "summary": "قبيل إقامة صلاة الجمعة الموحدة في ساحة التحرير ببغداد، نشر صالح محمد العراقي رسالة كتبها السيد الصدر بخط يده جاء فيها: «لا مكان للفاسدين في جمعتنا الموحدة».",
-   "source": {
-    "name": "شبكة 964",
-    "url": "https://964media.com/743026/"
-   },
-   "status": "verified",
-   "offlineAllowed": false
-  },
-  {
-   "id": "auto-2026-12-04-khutbat-tahrir",
-   "type": "speech",
-   "title": "خطبة صلاة الجمعة الموحدة في ساحة التحرير",
-   "date": "2026-12-04",
-   "topics": [
-    "صلاة الجمعة الموحدة",
-    "الإصلاح",
-    "حصر السلاح"
-   ],
-   "summary": "في خطبة الصلاة الموحدة بساحة التحرير، دعا السيد الصدر القضاء العراقي إلى مساندة السلطتين التشريعية والتنفيذية في الإصلاحات، وحذّر من مجاملة الفاسدين، وشدد على حصر السلاح وبناء عراق ذي سيادة «بلا تهريب ولا تشريق ولا تغريب».",
-   "source": {
-    "name": "شبكة 964",
-    "url": "https://964media.com/743194/"
-   },
-   "status": "verified",
-   "offlineAllowed": false
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الخامسة عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=t7nWCvtiUcg&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=14"
-   },
-   "id": "speech-2026-12-13-y55q",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الرابعة عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=uexZJa2jcW8&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=13"
-   },
-   "id": "speech-2026-12-13-xct9",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الثانية عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=34VJG3bwibE&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=12"
-   },
-   "id": "speech-2026-12-13-ws2i",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الحادية عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=qUKwkHqXwtA&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=11"
-   },
-   "id": "speech-2026-12-13-w87c",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة العاشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=USO8HYP1JOw&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=10"
-   },
-   "id": "speech-2026-12-13-vfql",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة التاسعة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=j0b5PbYDN_I&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=9"
-   },
-   "id": "speech-2026-12-13-uvc9",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الثامنة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=zFBQn4QTaUA&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=8"
-   },
-   "id": "speech-2026-12-13-u8at",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة السابعة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات للسيد الشهيد الصدر بخصوص (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله  (( تقريباً))..(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد للسيد الصدر قدس سره))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=tGBFmSWSeVI&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=7"
-   },
-   "id": "speech-2026-12-13-tjyl",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة السادسة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=5ZsvOZvlOVs&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=6"
-   },
-   "id": "speech-2026-12-13-t0qd",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الخامسة الكاملة للسيد الشهيد الصدر قدس سره",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى انجاز كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة \nانتظرونا قريبا تنزيل كل المحاظرات الشريفة للسيد الشهيد بخصوص (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدربتقديم المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع  بتقديم الشيخ عبد الستار البهادلي)) ان شاء الله تعالى ولا تنسونا بالدعاء",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=glYdFOgOzPQ&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=5"
-   },
-   "id": "speech-2026-12-13-seqa",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الرابعة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا السيد الشهيد الصدر قدس سره بالفاتحة والدعاء \\\\",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=2TzD2fqSijo&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=4"
-   },
-   "id": "speech-2026-12-13-rh51",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الثالثة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا  والفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=G1OYf64c09w&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=3"
-   },
-   "id": "speech-2026-12-13-qy1h",
-   "status": "verified"
-  },
-  {
-   "type": "speech",
-   "title": "الخطبة الثانية الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا  الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://www.youtube.com/watch?v=n_bLYL7wXjE&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=2"
-   },
-   "id": "speech-2026-12-13-ppfl",
-   "status": "verified"
-  },
-  {
-   "id": "speech-2026-10-29-24mn",
-   "type": "speech",
-   "title": "الخطبة الاولى الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
-   "topics": [],
-   "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا  الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))))",
-   "summaryIsEditorial": true,
-   "media": {
-    "video": "https://youtu.be/Rtr3xxV1-Dw?si=BnhEegG5luMTq4a4"
-   },
-   "status": "verified"
-  }
- ],
- "adhkar": [
-  {
-   "id": "dhikr-mwcjrw7k",
-   "title": "فضل ليلة الجمعة ونهارها وأعمالها",
-   "category": "أذكار يومية",
-   "text": "اعلم أنّ ليلة الجمعة ونهارها يمتازان على سائر الليالي والأيام سموّاً وشرفاً ونباهة. روي عن النّبي (صلى الله عليه وآله) قال: «إنّ ليلة الجمعة ونهارها أربع وعشرون ساعة لله عزّ وجلّ في كلّ ساعة ستمائة الف عتيق من النّار».\nوعن الصّادق (عليه السلام) قال: «من مات ما بين زوال الشمس من يوم الخميس الى زوال الشمس من يوم الجمعة أعاذه الله من ضغطة القبر».\nوعنه (عليه السلام) أيضاً قال: «إنّ للجمعة حقّاً فإياك أن تضيّع حرمته أو تقصّر في شيءٍ من عبادة الله تعالى والتقرّب إليه بالعمل الصّالح وترك المحارم كلّها فإنّ الله تعالى يضاعف فيه الحسنات ويمحو السّيّئات ويرفع فيه الدّرجات، ويومه مثل ليلته فإن استطعت أن تحييها بالدّعاء والصّلاة فافعل فإنّ الله تعالى يرسل فيها الملائكة الى السّماء الدّنيا لتضاعف فيها الحسنات وتمحو فيها السيّئات، وانّ الله واسعٌ كريم.\nوأيضاً في حديث معتبر عنه (عليه السلام) قال: «إنّ المؤمن ليدعو في الحاجة فيؤخر الله حاجته التي سأل الى يوم الجمعة ليخصّه بفضله (أي ليضاعف له بسبب فضل يوم الجمعة). وقال: لمّا سأل إخوة يوسف يعقوب أن يستغفر لهم قال: سوف أستغفر لكم ربّي ثمّ أخّر الاستغفار إلى السّحر من ليلة الجمعة كي يستجاب له».\nوعنه أيضاً قال: «إذا كانت ليلة الجمعة رفعت حيتان البحر رؤوسها ودوابّ البراري، ثمّ نادت بصوتٍ طلق: ربّنا لا تعذّبنا بذنوب الآدميّين».\nوعن الباقر (عليه السلام) قال: «إنّ الله تعالى ليأمر ملكاً فينادي كلّ ليلة جمعة من فوق عرشه من أوّل اللّيل إلى آخره: ألا عبد مؤمن يدعوني لآخرته ودنيا ه قبل طلوع الفجر فأجيبه، ألا عبد مؤمن يتوب إليّ من ذنوبه قبل طلوع الفجر فأتوب عليه، ألا عبد مؤمن قد قترت عليه رزقه فيسألني الزّيادة في رزقه قبل طلوع الفجر فأزيده وأوسع عليه، ألا عبد مؤمن سقيم فيسألني أن أشفيه قبل طلوع الفجر فأعافيه، ألا عبد مؤمن مغموم محبوس يسألني أن أطلقه من حبسه وأفرج عنه قبل طلوع الفجر فأطلقه وأخلّي سبيله، ألا عبد مظلوم يسألني أن آخذ له بظلامته قبل طلوع الفجر فأنتصر له وآخذ بظلامته. قال: فلا يزال ينادي حتّى يطلع الفجر».\nوعن أمير ألمؤمنين (عليه السلام) قال: «إنّ الله اختار الجمعة فجعل يومها عيداً، واختار ليلتها فجعلها مثلها. وإنّ من فضلها أن لا يسأل الله عزّ وجلّ أحد يوم الجمعة حاجة إلّا استجيب له، وإن استحقّ قومٌ عقاباً فصادفوا يوم الجمعة وليلتها صرف عنهم ذلك ولم يبق شيءٌ ممّا أحكمه الله وفضّله إلّا أبرمه في ليلة الجمعة. فليلة الجمعة أفضل اللّيالي ويومها أفضل الأيام».\nوعن الصّادق (عليه السلام) قال: «اجتنبوا المعاصي ليلة الجمعة، فإنّ السّيّئة مضاعفة والحسنة مضاعفة، ومن ترك معصية الله ليلة الجمعة غفر الله له كلّ ما سلف، ومن بارز الله ليلة الجمعة بمعصية أخذه الله بكلّ ما عمل في عمره وضاعف عليه العذاب بهذه المعصية».\nوبسند معتبر عن الرّضا (عليه السلام) قال: «قال رسول الله (صلى الله عليه وآله) : إنّ يوم الجمعة سيّد الأيام يضاعف الله عزّ وجلّ فيه الحسنات ويمحو فيه السيئات ويرفع فيه الدّرجات ويستجيب فيه الدّعوات ويكشف فيه الكربات ويقضي فيه الحوائج العظام، وهو يوم المزيد لله فيه عتقاء وطلقاء من النّار ما دعا فيه أحد من النّاس وعرف حقّه وحرمته إلاّ كان حقّاً على الله عزّ وجلّ أن يجعله من عتقائه و طلقاءه من النّار، فإن مات في يومه أو ليلته مات شهيداً وبعث آمناً. وما استخفّ أحد بحرمته وضيّع حقّه إلاّ كان حقاً على الله عزّ وجلّ أن يصلّيه نار جهنّم إلاّ أن يتوب».\nوبأسناد معتبرة عن الباقر (عليه السلام) قال: «ما طلعت الشّمس بيوم أفضل من يوم الجمعة، وإنّ كلّام الطّير إذا لقى بعضها بعضاً: سلام سلام يوم صالح».\nوبسند معتبر عن الصّادق (عليه السلام) قال: «من وافق منكم يوم الجمعة فلا يشتغلن بشيء غير العبادة فإنّ فيه يغفر للعباد وتنزل عليهم الرّحمة». وفضل ليلة الجمعة ونهارها أكثر من أن يورد في هذه الوجيزة.",
-   "reference": "مفاتح الجنان"
-  },
-  {
-   "id": "dhikr-mvtyp5mu",
-   "title": "دعاء يوم السبت",
-   "category": "أدعية قرآنية",
-   "text": "بِسْمِ الله الرَّحْمَنِ الرَّحِيمِ : بِسْمِ اللّهِ كَلِمَةِ الْمُعْتَصِمِينَ ، وَمَقَالَةِ الْمُتَحَرِّزِينَ ، وَأَعُوذُ بِالِلّه تَعَالى مِنْ جَوْرِ الْجآئِرِينَ ، وَكَيْدِ الْحاسِدِينَ ، وَبَغْيِ الظَّالِمِينَ ، وَأَحْمَدُهُ فَوْقَ حَمْدِ الْحامِدِينَ . اَللَّهُمَّ أَنْتَ الْواحِدُ بِلا شَرِيك ، وَالْمَلِكُ بِلا تَمْلِيكٍ ، لا تُضَادُّ فِي حُكْمِكَ ، وَلا تُنازَعُ فِي مُلْكِكَ . أَسْأَلُكَ أَنْ تُصَلِّىَ عَلَى مُحَمَّدٍ وَآلِهِ ، عَبْدِكَ وَرَسُولِكَ ، وَأَنْ تُوزِعَنِي مِنْ شُكْرِ نُعْمَاكَ ما تَبْلُغُ بِي غَايَةَ رِضَاكَ ، وَأَنْ تُعِينَنِي عَلى طاعَتِكَ ، وَلُزُومِ عِبادَتِكَ ، وَاسْتِحْقاقِ مَثُوبَتِكَ بِلُطْفِ عِنايَتِكَ ، وَتَرْحَمَنِي ، وَتَصُدَّنِي [ وصُدَّني ] عَنْ مَعَاصِيكَ مَا أَحْيَيْتَنِي ، وَتُوَفِّقَنِي لِما يَنْفَعُنِي ما أَبْقَيْتَنِي ، وَأَنْ تَشْرَحَ بِكِتابِكَ صَدْرِي ، وَتَحُطَّ بِتِلاوَتِهِ وِزْرِي ، وَتَمْنَحَنِي السَّلامَةَ فِي دِينِي وَنَفْسِي ، وَلا تُوحِشَ بِي أَهْلَ أُنْسِي ، وَتُتِمَّ إحْسَانَكَ فِيما بَقِيَ مِنْ عُمُرِي كَما أَحْسَنْتَ فِيما مَضَى مِنْهُ يا أَرْحَمَ الرَّاحِمِينَ .",
-   "reference": "مفاتح الجنان"
-  },
-  {
-   "id": "dhikr-mvtyom1x",
-   "title": "دعاء يوم الجمعة",
-   "category": "أدعية قرآنية",
-   "text": "بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ : اَلحَمْدُ للهِ الأَوَّلِ قَبْلَ الإِنْشاءِ وَالإِحْياءِ وَالآخِرِ بَعْدَ فَناءِ الأَشْياءِ ، العَلِيمِ الَّذِي لا يَنْسَى مَنْ ذَكَرَهُ وَلا يَنْقُصُ مَنْ شَكَرَهُ وَلا يَخِيبُ مَنْ دَعاهُ وَلا يَقْطَعُ رَجاءَ مَنْ رَجاهُ . اَللّهُمَّ إِنِّي أُشْهِدُكَ وَكَفى بِكَ شَهِيداً ، وَأُشْهِدُ جَمِيعَ مَلائِكَتِكَ وَسُكَّانَ سَمَاواتِكَ وَحَمَلَةَ عَرْشِكَ ، وَمَنْ بَعَثْتَ مِنْ أَنْبِيائِكَ وَرُسُلِكَ ، وَأَنْشَأْتَ مِنْ أَصْنافِ خَلْقِكَ ـ أَنِّي أَشْهَدُ أَنَّكَ أَنْتَ الله لا إِلهَ إِلاّ أَنْتَ وَحْدَكَ لاشَرِيكَ لَكَ وَلا عَدِيلَ ، وَلا خُلْفَ لِقَوْلِكَ وَلا تَبْدِيلَ ، وَأَنَّ مُحَمَّداً ـ صَلَّى الله عَلَيْهِ وَآلِهِ ـ عَبْدُكَ وَرَسُولُكَ أَدّى ماحَمَّلْتَهُ إِلى العِبادِ وَجاهَدَ فِي الله ـ عَزَّ وَجلَّ ـ حَقَّ الجِهادِ ، وَأَنَّهُ بَشَّرَ بِما هُوَ حَقٌ مِنَ الثَّوابِ ، وَأَنْذَرَ بِما هُوَ صِدْقٌ مِنَ العِقابِ . اَللّهُمَّ ثَبِّتْنِي عَلى دِينِكَ ما أَحْيَيْتَنِي ، وَلاتُزِغْ قَلْبِي بَعْدَ إِذْ هَدَيْتَنِي ، وَهَبْ لِي مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الوَهّابُ ، صَلِّ عَلى مُحَمَّدٍ وَعَلى آل مُحَمَّدٍ ، وَاجْعَلْنِي مِنْ أَتْباعِهِ وَشِيعَتِهِ ، وَاحْشُرْنِي فِي زُمْرَتِهِ ، وَوَفِّقْنِي لِأَداءِ فَرْضِ الجُمُعاتِ ، وَما أَوْجَبْتَ عَلَيَّ فِيها مِنْ الطّاعاتِ ، وَقَسَمْتَ لِأَهْلِها مِنَ العَطاءِ فِي يَوْمِ الجَزاءِ . إِنَّكَ أَنْت‌َ العَزِيزُ الحَكِيمُ .",
-   "reference": "مفاتح الجنان"
-  },
-  {
-   "id": "dhikr-mvtyjq1k",
-   "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الخميس",
-   "category": "أدعية قرآنية",
-   "text": "دُعاء يوم الخميس من أدعية الأسبوع للإمام السجاد (عليه السلام) أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. ويبتدأ بالتحميد لله تعالى ويطلب منه تعالى أن لا يفجعه بالمعاصي فيه وفي غيره وأن يصرف عنه شرور الأيام والليالي وأن يرزقه خير اليوم وخير الأيام التي تليه ويطلب من الله في الخميس خمسا: سلامة يقوى بها على الطاعة وعبادة يستحق بها جزيل الثواب وسعة من الرزق الحلال والأمن من مواقف الخوف والدخول في حصن الله من الهموم والغموم.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ الَّذي أذهَبَ اللَّيلَ مُظلِماً بِقُدرَتِهِ، وَجاءَ بِالنَّهارِ مُبصِراً بِرَحمَتِهِ، وَكَساني ضيائَهُ وَأنا في نِعمَتِهِ. اللهُمَّ فَكَما أبقَيتَني لَهُ فَأبقِني لأمثالِهِ، وَصَلِّ عَلى النَّبيّ مُحَمَّدٍ وَآلِهِ، وَلا تَفجَعني فيهِ وَفي غَيرِهِ مِنَ اللَّيالي وَالأيامِ بِارتِكابِ المَحارِمِ وَاكتِسابِ المَآثِمِ، وَارزُقني خَيرَهُ وَخَيرَ ما فيهِ وَخَيرَ ما بَعدَهُ، وَاصرِف عَنّي شَرَّهُ وَشَرَّ ما فيهِ وَشَرَّ ما بَعدَهُ. اللهُمَّ إنّي بِذِمَّةِ الإسلامِ أتَوَسَّلُ إلَيكَ، وَبِحُرمَةِ القُرآنِ أعتَمِدُ عَلَيكَ، وَبِمُحَمَّدٍ المُصطَفى (صلى الله عليه وآله) أستَشفِعُ لَدَيكَ، فَاعرِفِ اللهُمَّ ذِمَّتي الَّتي رَجَوتُ بِها قضاء حاجَتي، يا أرحَمَ الرَّاحِمينَ. اللهُمَّ اقضِ لي في الخَميسِ خَمساً: لا يَتَّسِعُ لَها إلاّ كَرَمُكَ، وَلا يُطيقُها إلاّ نِعَمُكَ: سَلامَةً أقوى بِها عَلى طاعَتِكَ، وَعِبادَةً أستَحِقُّ بِها جَزيلَ مَثوبَتِكَ، وَسَعَةً في الحالِ مِنَ الرّزقِ الحَلالِ، وَأن تُؤمِنَني في مَواقِفِ الخَوفِ بِأمنِكَ، وَتَجعَلَني مِن طَوارِقِ الهُمومِ وَالغُمومِ في حِصنِكَ، وَصَلِّ عَلى مُحمَّدٍ وَآلِ مُحَمَّدٍ، وَاجعَل تَوَسُّلي بِهِ شافِعاً يَومَ القيامة نافِعاً، إنَّكَ أنتَ أرحَمُ الرَّاحِمينَ.",
-   "reference": "مفاتح الجنان"
-  },
-  {
-   "id": "dhikr-mvtyiwro",
-   "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الأربعاء",
-   "category": "أدعية قرآنية",
-   "text": "دُعاء يوم الأربعاء، من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. ويبتدأ بالتحميد لله (تعالى) ويبين جانبا من الصفات الإلهية كـ المحيي والمميت والشافي والمعافي وغيرها ثم يشتكي ويتضرع إلى الله من تفريطه وزلاته ثم يطلب في الأربعاء أربعا: قوة في طاعة الله، ونشاطا في عبادة الله، ورغبة في ثواب الله وزهدا في أليم عقاب الله.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ الَّذي جَعَلَ اللّيلَ لِباساً وَالنَّومَ سُباتاً، وَجَعَلَ النَّهارَ نُشوراً، لَكَ الحَمدُ أن بَعَثتَني مِن مَرقَدي وَلَو شِئتَ جَعَلتَهُ سَرمَداً، حَمداً دائِماً لا يَنقَطِعُ أبَداً وَلا يُحصي لَهُ الخَلائِقُ عَدَداً. اللهُمَّ لَكَ الحَمدُ أن خَلَقتَ فَسَوَّيتَ وَقَدَّرتَ وَقَضَيتَ وَأمَتَّ وَأحيَيتَ وَأمرَضتَ وَشَفَيتَ وَعافَيتَ وَأبلَيتَ، وَعَلى العَرشِ استَوَيتَ وَعَلى المُلكِ احتَوَيتَ. أدعوكَ دُعاءَ مَن ضَعُفَت وَسيلَتُهُ وَانقَطَعَت حيلَتُهُ وَاقتَرَبَ أجَلُهُ وَتَدانى في الدُّنيا أمَلُهُ، وَاشتَدَّت إلى رَحمَتِكَ فاقَتُهُ وَعَظُمَت لِتَفريطِهِ حَسرَتُهُ وَكَثُرَت زَلَّتُهُ وَعَثرَتُهُ وَخَلُصَت لِوَجهِكَ تَوبَتُهُ. فَصَلِّ عَلى مُحَمَّدٍ خاتَمِ النَّبيّينَ وَعَلى أهلِ بَيتِهِ الطَّيِّبينَ الطَّاهِرينَ، وَارزُقني شَفاعَةَ مُحَمَّدٍ (صلى الله عليه وآله)، وَلا تَحرِمني صُحبَتَهُ إنَّكَ أنتَ أرحَمُ الرّاحِمينَ. اللهُمَّ اقضِ لي في الأربِعاءِ أربَعاً: اجعَل قوَّتي في طاعَتِكَ، وَنَشاطي في عِبادَتِكَ، وَرَغبَتي في ثَوابِكَ، وَزُهدي فيما يوجِبُ لي أليمَ عِقابِكَ، إنَّكَ لَطيفٌ لِما تَشاءُ.",
-   "reference": "مفاتح الجنان"
-  },
-  {
-   "id": "dhikr-mvtyhnp4",
-   "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الثلاثاء",
-   "category": "أدعية قرآنية",
-   "text": "دُعاء يوم الثلاثاء، من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. ويبتدأ بالتحميد لله (تعالى) والاستعاذة من شر النفس الأمارة والفجار والسلاطين والأعداء ثم يتمنى أن يكون في عداد جند الله الغالبون وحزب الله المفلحون وأولياء الله الذين لا خوف عليهم ولا هم يحزنون ثم يطلب صلاح دينه وإصلاح آخرته ثم يصلي على النبي وآله (عليهم السلام).\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ وَالحَمدُ حَقُهُ كَما يَستِحِقُّهُ حَمداً كَثيراً، وَأعوذُ بِهِ مِن شَرِّ نَفسي ؛ إنَّ النَّفسَ لأمّارَةٌ بِالسّوءِ إلاّ ما رَحِمَ رَبّي، وَأعوذُ بِهِ مِن شَرِّ الشَّيطانِ الَّذي يَزيدُني ذَنباً إلى ذَنبي، وَاحتَرِزُ بِهِ مِن كُلِّ جَبّارٍ فاجِرٍ، وَسُلطانٍ جائِرٍ، وَعَدوٍ قاهِرٍ. اللهُمَّ اجعَلني مِن جُندِكَ فَإنَّ جُندَكَ هُمُ الغالِبونَ، وَاجعَلني مِن حِزبِكَ فَإنَّ حِزبَكَ هُمُ المُفلِحونَ، وَاجعَلني مِن أوليائِكَ فَإنَّ أوليائكَ لا خَوفٌ عَلَيهِم وَلاهُم يَحزَنون. اللهُمَّ أصلِـح لي ديني فَإنَّهُ عِصمَةُ أمري، وَأصلِـح لي آخِرَتي فَإنَّها دارُ مَقَرّي وَإلَيها مِن مُجاوَرَةِ اللئامِ مَفَرّي، وَاجعَل الحياةَ زيادَةً لي في كُلِّ خَيرٍ وَالوَفاةَ راحَةً لي مِن كُلِّ شَرٍ اللهُمَّ صَلِّ عَلى مُحَمَّدٍ خاتَمِ النَّبيّينَ وَتَمامِ عِدَّةِ المُرسَلينَ، وَعَلى آلِهِ الطَّيِّبينَ الطَّاهِرينَ وَأصحابِهِ المُنتَجَبينَ، وَهَب لي في الثُّلاثاءِ ثَلاثاً: لاتَدَع لي ذَنباً إلاّ غَفَرتَهُ، وَلا غَمّاً إلاّ أذهَبتَهُ، وَلا عَدوّاً إلاّ دَفَعتَهُ. بِبِسمِ الله خَيرِ الأَسْماءِ، بِسمِ الله رَبِّ الأرضِ وَالسَّماء أستَدفِعُ كُلَّ مَكروهٍ أوَّلُهُ سَخَطُهُ، وَأستَجلِبُ كُلَّ مَحبوبٍ أوَّلُهُ رِضاهُ، فَاختِم لي مِنكَ بِالغُفرانِ يا وَليَّ الإحسانِ.",
-   "reference": "مفاتيح الجنان"
-  },
-  {
-   "id": "dhikr-mvtygili",
-   "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الاثنين",
-   "category": "أدعية قرآنية",
-   "text": "دُعاء يوم الاثنين من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. يبتدأ بالتحميد لله (تعالى) والثناء عليه جل ثناؤه وأنه هو الذي تنقاد له الجبابرة لهيبته ومن خشيته وعظمته ثم يطلب الصلاح والفلاح والنجاح لجميع ساعات يومه ويستجير من الفزع والجزع والوجع ويستغفر الله من النذور والوعود والمظالم التي لم يخرج منها ويطلب من الله أن يرضيهم هو من فضله.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ الَّذي لَم يُشهِد أحَداً حينَ فَطَرَ السَّماواتِ وَالأرضَ، وَلا اتَّخَذَ مُعيناً حينَ بَرَأ النَّسَماتِ. لَم يُشارَك في الإلهيَّةِ، وَلَم يُظاهَر في الوَحدانِيَّةِ. كَلَّتِ الألسُنُ عَن غايَةِ صِفَتِهِ، وَالعُقولُ عَن كُنهِ مَعرِفَتِهِ، وَتَواضَعَتِ الجَبابِرَةُ لِهَيبَتِهِ، وَعَنَتِ الوُجوهُ لِخَشيَتِهِ، وَانقادَ كُلُّ عَظيمٍ لِعَظَمَتِهِ.\nفَلَكَ الحَمدُ مُتَواتِراً مُتَّسِقاً ومُتَوالياً مُستَوسِقاً وَصَلَواتُهُ عَلى رَسولِهِ أبَداً وَسَلامُهُ دائِماً سَرمَداً.\nاللهُمَّ اجعَل أوَّلَ يَومي هذا صَلاحاً وَأوسَطَهُ فَلاحاً وَآخِرَهُ نَجاحاً، وَأعوذُ بِكَ مِن يَومٍ أوَّلُهُ فَزَعٌ، وَأوسَطُهُ جَزَعٌ وَآخِرُهُ وَجَعٌ. اللهُمَّ إنّي أستَغفِرُكَ لكلّ نَذرٍ نَذَرتُهُ وَكُلِّ وَعدٍ وَعَدتُهُ، وَكُلِّ عَهدٍ عاهَدتُهُ ثمّ لَم أفِ بِهِ، وَأسألُكَ في مَظالِمِ عِبادِكَ عِندي فَأيُّما عَبدٍ مِن عَبيدِكَ أو أمَةٍ مِن إمائِكَ كانَت لَهُ قِبَلي مَظلِمَةٌ ظَلَمتُها إياهُ في نَفسِهِ، أو في عِرضِهِ أو في مالِهِ أو في أهلِهِ وَوُلْدِهِ، أو غيبَةٌ اغتَبتُهُ بِها، أو تَحامُلٌ عَلَيهِ بِمَيلٍ، أو هَوَىً، أو أنَفَةٍ أو حَميَّةٍ، أو رياءٍ أو عَصَبيَّةٍ، غائِباً كانَ أو شاهِداً، وحَياً كانَ أو مَيِّتاً، فَقَصُرَت يَدي وَضاقَ وُسعي عَن رَدِّها إلَيهِ والتَحَلُّلِ مِنهُ، فَأسألُكَ يا مَن يَملِكُ الحاجاتِ وَهي مُستَجيبَةٌ لِمَشيئَتِهِ وَمُسرِعَةٌ إلى إرادَتِهِ أن تُصَلِّيَ عَلى مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَأن تُرضيَهُ عَنّي بِما شِئتَ، وَتَهَبَ لي مِن عِندِكَ رَحمَةً إنَّهُ لا تَنقُصُكَ المَغفِرَةُ ولا تَضُرُّكَ المَوهِبَةُ، يا أرحَمَ الرَّاحِمينَ.\nاللهُمَّ أولِني في كُلِّ يَومٍ اثنينِ نِعمَتَينِ مِنكَ ثِنتَينِ: سَعادَةً في أوَّلِهِ بِطاعَتِكَ، وَنِعمَةً في آخِرِهِ بِمَغفِرَتِكَ، يا مَن هُوَ الإلهُ وَلا يَغفِرُ الذُّنوبَ سِواهُ.",
-   "reference": "مفاتيح الجنان"
-  },
-  {
-   "id": "dhikr-mvtyeyej",
-   "title": "دُعاء يوم الأحد",
-   "category": "أدعية قرآنية",
-   "text": "دُعاء يوم الأحد، من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. يبدأ بالثناء على الله (تعالى) والاستجارة بعفوه ورضوانه من الظلم والتعدي والأحزان المتتابعة ومن مصائب الدهر ومن انتهاء مهلة الحياة قبل الاستعداد للآخرة ثم يرغب إلى الله في العافية والسلامة والابتعاد عن وساوس الشيطان والسلطان وقبول الصلاة والعبادات وتجنب الشرك والإلحاد والصلاة على النبي محمد وآله الأطهار.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nبِسمِ الله الَّذي لا أرجو إلاّ فَضلَهُ، وَلا أخشى إلاّ عَدلَهُ، وَلا أعتَمِدُ إلاّ قَولَهُ، وَلا اُمسِكُ إلاّ بِحَبلِهِ. بِكَ أستَجيرُ يا ذا العَفوِ وَالرِّضوانِ مِن الظُّلمِ وَالعُدوانِ، وَمِن غِيَرِ الزَّمانِ، وَتواتُرِ الأحزانِ، وَطوارِقِ الحَدَثانِ، وَمِن انقضاء المُدَّةِ قَبلَ التَّأهُبِ وَالعُدَّةِ. وَإياكَ أستَرشِدُ لِما فيهِ الصَّلاحُ وَالإصلاحُ، وَبِكَ أستَعينُ فيما يَقتَرِنُ بِهِ النَّجاحُ وَالإنجاحُ، وَإياكَ أرغَبُ في لِباسِ العافيَةِ وَتَمامِها وَشُمولِ السَّلامَةِ وَدَوَامِها، وأعوذُ بِكَ يا رَبِّ مِن هَمَزاتِ الشَّياطينِ، وَأحتَرِزُ بِسُلطانِكَ مِن جَورِ السَّلاطينِ. فَتَقَبَّل ما كانَ مِن صَلاتي وَصَومي، وَاجعَل غَدي وَما بَعدَهُ أفضَلَ مِن ساعَتي وَيَومي، وَأعِزَّني في عَشيرَتي وَقَومي، وَاحفَظني في يَقظَتي وَنَومي، فَأنتَ اللهُ خَيرٌ حافِظاً وَأنتَ أرحَمُ الرّاحِمينَ.\nاللهُمَّ إنّي أبرأُ إلَيكَ في يَومي هذا وَما بَعدَهُ مِنَ الآحادِ مِنَ الشِّركِ وَالإلحادِ، وَاُخلِصُ لَكَ دُعائي تَعَرُّضاً لِلإجابَةِ، وَاُقيمُ عَلى طاعَتِكَ رَجاءً لِلإثابَةِ، فَصَلِّ عَلى مُحَمَّدٍ خَيرِ خَلقِكَ الدَّاعي إلى حَقِّكَ، وَأعِزَّني بِعِزِّكَ الَّذي لا يُضامُ، وَاحفَظني بِعَينِكَ الَّتي لا تَنامُ، وَاختِم بِالانقِطاعِ إلَيكَ أمري وَبِالمَغفِرَةِ عُمري، إنَّكَ أنتَ الغَفورُ الرَّحيمُ.",
-   "reference": "مفاتح الجنان"
-  },
-  {
-   "id": "dhikr-mvtls9hv",
-   "title": "من الأذكار المستحبة يوميا",
-   "category": "أذكار يومية",
-   "text": "💢من الأذكار المستحبة يوميا 💢\n\n🔴 قول 100 مرة 🔴\n\n1⃣ ﻻ حول و ﻻ قوة اﻻ بالله\n🍓عن الصادق (ع) : رفع الله بها عنه سبعين نوعا من البﻻء ، ايسرهم الهم و لم يصبه الفقر\n\n2⃣ ﻻ اله إﻻ الله الملك الحق المببن\n🍓عن الرسول (ص) : كان له امان من الفقر و أمن من وحشة القبر، و استجلب الغنى و فتحت له ابواب الجنة\n\n3⃣ سبحان الله و الحمد لله و ﻻ اله اﻻ الله و الله اكبر\n🍓عن الصادق (ع) : حرم الله جسده على النار.\n\n4⃣ سبحان الله\n5⃣ الحمدلله\n6⃣ الله اكبر\n7⃣ ﻻ اله اﻻ الله\n\n🍓عن الرسول (ص) : من سبح الله مئة مرة كل يوم كان أفضل ممن ساق مئة بدنة ( ناقة او بقرة ) الى بيت الله الحرام و من حمد الله مئة تحميدة كان أفضل ممن اعتق مئة عبد و من كبر الله مئة تكبيرة كان افضل ممن حمل مئة فرس في سبيل الله بسروجها و لجمها ( حبل او عصا تدهل في فم الدابة ) و من هلل الله مئة تهليلة كان افضل الناس عمﻻ اﻻ من قال اكثر من هذا.\n\n🔵 قول 10 مرات 🔵\n\n1⃣ التوحيد\n🍓عن الرسول (ص) : \"من قرأ التوحيد كل يوم عشر مرات لم يدركه في ذلك اليوم ذنب و ان جهد الشيطان\"\n\n2⃣ \"بسم الله الرحمن الرحيم ، ﻻ حول و ﻻ قوة اﻻ بالله العلي العظيم \"\n🍓عن الرسول (ص) خرج من ذنوبه كيوم ولدته أمه و دفع عنه سبعين بابا من البﻻء ، منها الجنون و الجذام و البرص و الفالج و وكل الله تعالى به الف ملك يستغفرون له\n\n⚪ قول 7 مرات ⚪\n\n1⃣ \"أسأل الله الجنة و اعوذ بالله من النار\" اﻻ قالت النار يا رب أعذه\"\n🍓عن الصادق (ع) : ما من عبد يقول ذلك كل يوم سبع مرات اﻻ قالت النار يا رب أعذه\n\n2⃣\"الحمد لله على كل نعمة كانت او هي كائنة\"\n🍓عن الصادق (ع) فقد ادى شكر ما مضى و شكر ما بقي.\n\n☑عن الصادق (ع) : ما من مؤمن يستغفر الله، بهذا الاستغفار، اﻻ غفر الله له \" استغفر الله الذي ﻻ اله اﻻ هو الحي القيوم بديع السماوات و الارض ذو الجﻻل و الاكرام و أسأله ان يتوب علي\"\n\n☑عن الصادق (ع) : من قال كل يوم خمسا و عشرين مرة : \"اللهم اغفر للمؤمنين و المؤمنات و المسلمين و المسلمات\"\n🍓كتب الله له بعدد كل مؤمن مضى و كل مؤمن بقي الى يوم القيامة حسنة و محا عنه سيئة و رفع له درجة\n\n☑ عن الصادق (ع) : قال الرسول (ص) من قال في كل يوم خمس عشرة مرة : \" ﻻ اله اﻻ الله حقا حقا ، ﻻ اله اﻻ الله ايمانا و تصديقا ، ﻻ اله اﻻ الله عبودية و رقا \"\n🍓أقبل الله عليه بوجهه فلم يصرف عنه حتى يدخل الجنة\n\n📚 مفاتيح الجنان 📚\n\n✨ليس من الضروري القيام بالاعمال كلها و لكن حاولوا ان تواظبوا على بعضها فإن اجرها عظيم جدا ✨",
-   "reference": ""
-  }
- ],
- "removed": []
+  "schema": 1,
+  "app": "muqtada-library",
+  "updatedAt": "2026-12-13T08:01:09.640804Z",
+  "hero": null,
+  "gallery": [
+    {
+      "file": "gallery/001-mxlioyxq.webp",
+      "thumb": "gallery/001-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/002-mxlioyxq.webp",
+      "thumb": "gallery/002-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/003-mxlioyxq.webp",
+      "thumb": "gallery/003-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/004-mxlioyxq.webp",
+      "thumb": "gallery/004-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/005-mxlioyxq.webp",
+      "thumb": "gallery/005-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/006-mxlioyxq.webp",
+      "thumb": "gallery/006-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/007-mxlioyxq.webp",
+      "thumb": "gallery/007-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/008-mxlioyxq.webp",
+      "thumb": "gallery/008-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/009-mxlioyxq.webp",
+      "thumb": "gallery/009-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/010-mxlioyxq.webp",
+      "thumb": "gallery/010-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/011-mxlioyxq.webp",
+      "thumb": "gallery/011-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/012-mxlioyxq.webp",
+      "thumb": "gallery/012-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/013-mxlioyxq.webp",
+      "thumb": "gallery/013-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/014-mxlioyxq.webp",
+      "thumb": "gallery/014-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/015-mxlioyxq.webp",
+      "thumb": "gallery/015-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/016-mxlioyxq.webp",
+      "thumb": "gallery/016-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/017-mxlioyxq.webp",
+      "thumb": "gallery/017-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/018-mxlioyxq.webp",
+      "thumb": "gallery/018-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/019-mxlioyxq.webp",
+      "thumb": "gallery/019-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/020-mxlioyxq.webp",
+      "thumb": "gallery/020-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/021-mxlioyxq.webp",
+      "thumb": "gallery/021-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/022-mxlioyxq.webp",
+      "thumb": "gallery/022-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/023-mxlioyxq.webp",
+      "thumb": "gallery/023-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/024-mxlioyxq.webp",
+      "thumb": "gallery/024-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/025-mxlioyxq.webp",
+      "thumb": "gallery/025-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/026-mxlioyxq.webp",
+      "thumb": "gallery/026-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/027-mxlioyxq.webp",
+      "thumb": "gallery/027-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/028-mxlioyxq.webp",
+      "thumb": "gallery/028-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/029-mxlioyxq.webp",
+      "thumb": "gallery/029-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/030-mxlioyxq.webp",
+      "thumb": "gallery/030-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/031-mxlioyxq.webp",
+      "thumb": "gallery/031-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/032-mxlioyxq.webp",
+      "thumb": "gallery/032-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/033-mxlioyxq.webp",
+      "thumb": "gallery/033-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/034-mxlioyxq.webp",
+      "thumb": "gallery/034-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/035-mxlioyxq.webp",
+      "thumb": "gallery/035-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/036-mxlioyxq.webp",
+      "thumb": "gallery/036-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/037-mxlioyxq.webp",
+      "thumb": "gallery/037-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/038-mxlioyxq.webp",
+      "thumb": "gallery/038-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/039-mxlioyxq.webp",
+      "thumb": "gallery/039-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/040-mxlioyxq.webp",
+      "thumb": "gallery/040-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/041-mxlioyxq.webp",
+      "thumb": "gallery/041-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/042-mxlioyxq.webp",
+      "thumb": "gallery/042-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/043-mxlioyxq.webp",
+      "thumb": "gallery/043-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/044-mxlioyxq.webp",
+      "thumb": "gallery/044-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/045-mxlioyxq.webp",
+      "thumb": "gallery/045-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/046-mxlioyxq.webp",
+      "thumb": "gallery/046-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/047-mxlioyxq.webp",
+      "thumb": "gallery/047-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/048-mxlioyxq.webp",
+      "thumb": "gallery/048-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/049-mxlioyxq.webp",
+      "thumb": "gallery/049-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/050-mxlioyxq.webp",
+      "thumb": "gallery/050-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/051-mxlioyxq.webp",
+      "thumb": "gallery/051-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/052-mxlioyxq.webp",
+      "thumb": "gallery/052-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/053-mxlioyxq.webp",
+      "thumb": "gallery/053-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/054-mxlioyxq.webp",
+      "thumb": "gallery/054-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/055-mxlioyxq.webp",
+      "thumb": "gallery/055-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/056-mxlioyxq.webp",
+      "thumb": "gallery/056-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/057-mxlioyxq.webp",
+      "thumb": "gallery/057-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/058-mxlioyxq.webp",
+      "thumb": "gallery/058-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/059-mxlioyxq.webp",
+      "thumb": "gallery/059-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/060-mxlioyxq.webp",
+      "thumb": "gallery/060-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/061-mxlioyxq.webp",
+      "thumb": "gallery/061-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/062-mxlioyxq.webp",
+      "thumb": "gallery/062-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/063-mxlioyxq.webp",
+      "thumb": "gallery/063-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/064-mxlioyxq.webp",
+      "thumb": "gallery/064-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/065-mxlioyxq.webp",
+      "thumb": "gallery/065-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/066-mxlioyxq.webp",
+      "thumb": "gallery/066-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/067-mxlioyxq.webp",
+      "thumb": "gallery/067-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/068-mxlioyxq.webp",
+      "thumb": "gallery/068-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/069-mxlioyxq.webp",
+      "thumb": "gallery/069-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/070-mxlioyxq.webp",
+      "thumb": "gallery/070-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/071-mxlioyxq.webp",
+      "thumb": "gallery/071-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/072-mxlioyxq.webp",
+      "thumb": "gallery/072-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/073-mxlioyxq.webp",
+      "thumb": "gallery/073-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/074-mxlioyxq.webp",
+      "thumb": "gallery/074-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/075-mxlioyxq.webp",
+      "thumb": "gallery/075-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/076-mxlioyxq.webp",
+      "thumb": "gallery/076-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/077-mxlioyxq.webp",
+      "thumb": "gallery/077-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/078-mxlioyxq.webp",
+      "thumb": "gallery/078-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/079-mxlioyxq.webp",
+      "thumb": "gallery/079-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/080-mxlioyxq.webp",
+      "thumb": "gallery/080-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/081-mxlioyxq.webp",
+      "thumb": "gallery/081-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/082-mxlioyxq.webp",
+      "thumb": "gallery/082-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/083-mxlioyxq.webp",
+      "thumb": "gallery/083-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/084-mxlioyxq.webp",
+      "thumb": "gallery/084-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/085-mxlioyxq.webp",
+      "thumb": "gallery/085-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/086-mxlioyxq.webp",
+      "thumb": "gallery/086-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/087-mxlioyxq.webp",
+      "thumb": "gallery/087-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/088-mxlioyxq.webp",
+      "thumb": "gallery/088-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/089-mxlioyxq.webp",
+      "thumb": "gallery/089-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/090-mxlioyxq.webp",
+      "thumb": "gallery/090-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/091-mxlioyxq.webp",
+      "thumb": "gallery/091-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/092-mxlioyxq.webp",
+      "thumb": "gallery/092-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/093-mxlioyxq.webp",
+      "thumb": "gallery/093-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/094-mxlioyxq.webp",
+      "thumb": "gallery/094-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/095-mxlioyxq.webp",
+      "thumb": "gallery/095-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    },
+    {
+      "file": "gallery/096-mxlioyxq.webp",
+      "thumb": "gallery/096-mxlioyxq.thumb.webp",
+      "title": "",
+      "source": "",
+      "sourceUrl": ""
+    }
+  ],
+  "items": [
+    {
+      "id": "auto-2026-12-06-tweet-2129657816",
+      "type": "statement",
+      "title": "تغريدة وزير القائد صالح محمد العراقي — 6 كانون الأول 2026",
+      "date": "2026-12-06",
+      "topics": [
+        "تغريدات"
+      ],
+      "source": {
+        "name": "حساب صالح محمد العراقي على منصة إكس",
+        "url": "https://x.com/salih_m_iraqi/status/2129657816419835973"
+      },
+      "originalUrl": "https://x.com/salih_m_iraqi/status/2129657816419835973",
+      "status": "verified"
+    },
+    {
+      "id": "auto-2026-12-02-islah-yantasir",
+      "type": "statement",
+      "title": "السيد الصدر بخط يده: العراق يقرر والشعب يدعم والإصلاح ينتصر",
+      "date": "2026-12-02",
+      "topics": [
+        "الإصلاح"
+      ],
+      "summary": "نشر السيد مقتدى الصدر تدوينة بخط يده وتوقيعه كتب فيها: «العراق يقرر، الشعب يدعم، والإصلاح ينتصر».",
+      "source": {
+        "name": "وكالة بغداد اليوم",
+        "url": "https://baghdadtoday.news/307707-.html"
+      },
+      "status": "verified",
+      "offlineAllowed": false
+    },
+    {
+      "id": "auto-2026-12-04-min-aliraq-ila-lubnan",
+      "type": "statement",
+      "title": "«من العراق إلى لبنان»: دعوة إلى الحوار وتغليب الحكمة",
+      "date": "2026-12-04",
+      "topics": [
+        "لبنان"
+      ],
+      "summary": "في تدوينة على منصة إكس، دعا السيد الصدر الأطراف اللبنانية إلى تغليب الحكمة والبدء بحوار جاد يحفظ للدولة هيبتها وللمقاومة سمعتها، معتبرًا أن ما يجري في بيروت «يُفرح العدو ويُحزن الصديق».",
+      "source": {
+        "name": "السومرية نيوز",
+        "url": "https://www.alsumaria.tv/news/politics/583070/"
+      },
+      "status": "verified",
+      "offlineAllowed": false
+    },
+    {
+      "id": "auto-2026-12-04-shukr-baad-aljumua",
+      "type": "statement",
+      "title": "شكر السيد الصدر بعد صلاة الجمعة الموحدة",
+      "date": "2026-12-04",
+      "topics": [
+        "صلاة الجمعة الموحدة"
+      ],
+      "summary": "بعد انتهاء صلاة الجمعة الموحدة، شكر السيد الصدر المشاركين وأشاد بحضور إخوته من السنة الذين لبّوا النداء، وشكر القوات الأمنية على حماية الجمع، وقائد القوات المسلحة الذي حضر وعاهد على الاستمرار بالإصلاح.",
+      "source": {
+        "name": "شبكة 964",
+        "url": "https://964media.com/743213/"
+      },
+      "status": "verified",
+      "offlineAllowed": false
+    },
+    {
+      "id": "auto-2026-12-03-la-makan-lilfasidin",
+      "type": "statement",
+      "title": "«لا مكان للفاسدين في جمعتنا الموحدة»",
+      "date": "2026-12-03",
+      "topics": [
+        "صلاة الجمعة الموحدة",
+        "الإصلاح"
+      ],
+      "summary": "قبيل إقامة صلاة الجمعة الموحدة في ساحة التحرير ببغداد، نشر صالح محمد العراقي رسالة كتبها السيد الصدر بخط يده جاء فيها: «لا مكان للفاسدين في جمعتنا الموحدة».",
+      "source": {
+        "name": "شبكة 964",
+        "url": "https://964media.com/743026/"
+      },
+      "status": "verified",
+      "offlineAllowed": false
+    },
+    {
+      "id": "auto-2026-12-04-khutbat-tahrir",
+      "type": "speech",
+      "title": "خطبة صلاة الجمعة الموحدة في ساحة التحرير",
+      "date": "2026-12-04",
+      "topics": [
+        "صلاة الجمعة الموحدة",
+        "الإصلاح",
+        "حصر السلاح"
+      ],
+      "summary": "في خطبة الصلاة الموحدة بساحة التحرير، دعا السيد الصدر القضاء العراقي إلى مساندة السلطتين التشريعية والتنفيذية في الإصلاحات، وحذّر من مجاملة الفاسدين، وشدد على حصر السلاح وبناء عراق ذي سيادة «بلا تهريب ولا تشريق ولا تغريب».",
+      "source": {
+        "name": "شبكة 964",
+        "url": "https://964media.com/743194/"
+      },
+      "status": "verified",
+      "offlineAllowed": false
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الخامسة عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=t7nWCvtiUcg&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=14"
+      },
+      "id": "speech-2026-12-13-y55q",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الرابعة عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=uexZJa2jcW8&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=13"
+      },
+      "id": "speech-2026-12-13-xct9",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الثانية عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=34VJG3bwibE&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=12"
+      },
+      "id": "speech-2026-12-13-ws2i",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الحادية عشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره الشريف))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=qUKwkHqXwtA&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=11"
+      },
+      "id": "speech-2026-12-13-w87c",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة العاشرة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=USO8HYP1JOw&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=10"
+      },
+      "id": "speech-2026-12-13-vfql",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة التاسعة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=j0b5PbYDN_I&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=9"
+      },
+      "id": "speech-2026-12-13-uvc9",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الثامنة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=zFBQn4QTaUA&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=8"
+      },
+      "id": "speech-2026-12-13-u8at",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة السابعة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات للسيد الشهيد الصدر بخصوص (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله  (( تقريباً))..(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد للسيد الصدر قدس سره))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=tGBFmSWSeVI&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=7"
+      },
+      "id": "speech-2026-12-13-tjyl",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة السادسة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=5ZsvOZvlOVs&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=6"
+      },
+      "id": "speech-2026-12-13-t0qd",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الخامسة الكاملة للسيد الشهيد الصدر قدس سره",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى انجاز كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة \nانتظرونا قريبا تنزيل كل المحاظرات الشريفة للسيد الشهيد بخصوص (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدربتقديم المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع  بتقديم الشيخ عبد الستار البهادلي)) ان شاء الله تعالى ولا تنسونا بالدعاء",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=glYdFOgOzPQ&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=5"
+      },
+      "id": "speech-2026-12-13-seqa",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الرابعة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا السيد الشهيد الصدر قدس سره بالفاتحة والدعاء \\\\",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=2TzD2fqSijo&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=4"
+      },
+      "id": "speech-2026-12-13-rh51",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الثالثة الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا  والفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=G1OYf64c09w&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=3"
+      },
+      "id": "speech-2026-12-13-qy1h",
+      "status": "verified"
+    },
+    {
+      "type": "speech",
+      "title": "الخطبة الثانية الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا  الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://www.youtube.com/watch?v=n_bLYL7wXjE&list=PLBJFRZ5Dnp9mIQaPoeiEOg-4kPkGq3Arc&index=2"
+      },
+      "id": "speech-2026-12-13-ppfl",
+      "status": "verified"
+    },
+    {
+      "id": "speech-2026-10-29-24mn",
+      "type": "speech",
+      "title": "الخطبة الاولى الكاملة للسيد الشهيد محمد صادق الصدر قدّسَ الله سره الشريف",
+      "topics": [],
+      "summary": "تم بحمد الله تعالى تنزيل كل الخطب الشريفة للسيد الشهيد الصدر قدس الله روحه الزكية الجنة وتنزيل كل المحاظرات  للسيد الشهيد الصدر بعنوان (( شذرات من سيرة الامام الحسين عليه السلام وعددها 68 محاضرة)) ((واللقاء النادر للسيد الشهيد الصدر مع المرحوم عباس الدراجي)) ((ولقاء ائمة الجمع))(( ولقاء الجمعة التاسع )) وكل الخطب واللقاءات للسيد القائد مقتدى الخير اعزه الله (( تقريباً)) .(( ولا تنسوا  الفاتحة والدعاء للسيد الشهيد الصدر قدس سره))))",
+      "summaryIsEditorial": true,
+      "media": {
+        "video": "https://youtu.be/Rtr3xxV1-Dw?si=BnhEegG5luMTq4a4"
+      },
+      "status": "verified"
+    }
+  ],
+  "adhkar": [
+    {
+      "id": "dhikr-mwcjrw7k",
+      "title": "فضل ليلة الجمعة ونهارها وأعمالها",
+      "category": "أذكار يومية",
+      "text": "اعلم أنّ ليلة الجمعة ونهارها يمتازان على سائر الليالي والأيام سموّاً وشرفاً ونباهة. روي عن النّبي (صلى الله عليه وآله) قال: «إنّ ليلة الجمعة ونهارها أربع وعشرون ساعة لله عزّ وجلّ في كلّ ساعة ستمائة الف عتيق من النّار».\nوعن الصّادق (عليه السلام) قال: «من مات ما بين زوال الشمس من يوم الخميس الى زوال الشمس من يوم الجمعة أعاذه الله من ضغطة القبر».\nوعنه (عليه السلام) أيضاً قال: «إنّ للجمعة حقّاً فإياك أن تضيّع حرمته أو تقصّر في شيءٍ من عبادة الله تعالى والتقرّب إليه بالعمل الصّالح وترك المحارم كلّها فإنّ الله تعالى يضاعف فيه الحسنات ويمحو السّيّئات ويرفع فيه الدّرجات، ويومه مثل ليلته فإن استطعت أن تحييها بالدّعاء والصّلاة فافعل فإنّ الله تعالى يرسل فيها الملائكة الى السّماء الدّنيا لتضاعف فيها الحسنات وتمحو فيها السيّئات، وانّ الله واسعٌ كريم.\nوأيضاً في حديث معتبر عنه (عليه السلام) قال: «إنّ المؤمن ليدعو في الحاجة فيؤخر الله حاجته التي سأل الى يوم الجمعة ليخصّه بفضله (أي ليضاعف له بسبب فضل يوم الجمعة). وقال: لمّا سأل إخوة يوسف يعقوب أن يستغفر لهم قال: سوف أستغفر لكم ربّي ثمّ أخّر الاستغفار إلى السّحر من ليلة الجمعة كي يستجاب له».\nوعنه أيضاً قال: «إذا كانت ليلة الجمعة رفعت حيتان البحر رؤوسها ودوابّ البراري، ثمّ نادت بصوتٍ طلق: ربّنا لا تعذّبنا بذنوب الآدميّين».\nوعن الباقر (عليه السلام) قال: «إنّ الله تعالى ليأمر ملكاً فينادي كلّ ليلة جمعة من فوق عرشه من أوّل اللّيل إلى آخره: ألا عبد مؤمن يدعوني لآخرته ودنيا ه قبل طلوع الفجر فأجيبه، ألا عبد مؤمن يتوب إليّ من ذنوبه قبل طلوع الفجر فأتوب عليه، ألا عبد مؤمن قد قترت عليه رزقه فيسألني الزّيادة في رزقه قبل طلوع الفجر فأزيده وأوسع عليه، ألا عبد مؤمن سقيم فيسألني أن أشفيه قبل طلوع الفجر فأعافيه، ألا عبد مؤمن مغموم محبوس يسألني أن أطلقه من حبسه وأفرج عنه قبل طلوع الفجر فأطلقه وأخلّي سبيله، ألا عبد مظلوم يسألني أن آخذ له بظلامته قبل طلوع الفجر فأنتصر له وآخذ بظلامته. قال: فلا يزال ينادي حتّى يطلع الفجر».\nوعن أمير ألمؤمنين (عليه السلام) قال: «إنّ الله اختار الجمعة فجعل يومها عيداً، واختار ليلتها فجعلها مثلها. وإنّ من فضلها أن لا يسأل الله عزّ وجلّ أحد يوم الجمعة حاجة إلّا استجيب له، وإن استحقّ قومٌ عقاباً فصادفوا يوم الجمعة وليلتها صرف عنهم ذلك ولم يبق شيءٌ ممّا أحكمه الله وفضّله إلّا أبرمه في ليلة الجمعة. فليلة الجمعة أفضل اللّيالي ويومها أفضل الأيام».\nوعن الصّادق (عليه السلام) قال: «اجتنبوا المعاصي ليلة الجمعة، فإنّ السّيّئة مضاعفة والحسنة مضاعفة، ومن ترك معصية الله ليلة الجمعة غفر الله له كلّ ما سلف، ومن بارز الله ليلة الجمعة بمعصية أخذه الله بكلّ ما عمل في عمره وضاعف عليه العذاب بهذه المعصية».\nوبسند معتبر عن الرّضا (عليه السلام) قال: «قال رسول الله (صلى الله عليه وآله) : إنّ يوم الجمعة سيّد الأيام يضاعف الله عزّ وجلّ فيه الحسنات ويمحو فيه السيئات ويرفع فيه الدّرجات ويستجيب فيه الدّعوات ويكشف فيه الكربات ويقضي فيه الحوائج العظام، وهو يوم المزيد لله فيه عتقاء وطلقاء من النّار ما دعا فيه أحد من النّاس وعرف حقّه وحرمته إلاّ كان حقّاً على الله عزّ وجلّ أن يجعله من عتقائه و طلقاءه من النّار، فإن مات في يومه أو ليلته مات شهيداً وبعث آمناً. وما استخفّ أحد بحرمته وضيّع حقّه إلاّ كان حقاً على الله عزّ وجلّ أن يصلّيه نار جهنّم إلاّ أن يتوب».\nوبأسناد معتبرة عن الباقر (عليه السلام) قال: «ما طلعت الشّمس بيوم أفضل من يوم الجمعة، وإنّ كلّام الطّير إذا لقى بعضها بعضاً: سلام سلام يوم صالح».\nوبسند معتبر عن الصّادق (عليه السلام) قال: «من وافق منكم يوم الجمعة فلا يشتغلن بشيء غير العبادة فإنّ فيه يغفر للعباد وتنزل عليهم الرّحمة». وفضل ليلة الجمعة ونهارها أكثر من أن يورد في هذه الوجيزة.",
+      "reference": "مفاتح الجنان"
+    },
+    {
+      "id": "dhikr-mvtyp5mu",
+      "title": "دعاء يوم السبت",
+      "category": "أدعية قرآنية",
+      "text": "بِسْمِ الله الرَّحْمَنِ الرَّحِيمِ : بِسْمِ اللّهِ كَلِمَةِ الْمُعْتَصِمِينَ ، وَمَقَالَةِ الْمُتَحَرِّزِينَ ، وَأَعُوذُ بِالِلّه تَعَالى مِنْ جَوْرِ الْجآئِرِينَ ، وَكَيْدِ الْحاسِدِينَ ، وَبَغْيِ الظَّالِمِينَ ، وَأَحْمَدُهُ فَوْقَ حَمْدِ الْحامِدِينَ . اَللَّهُمَّ أَنْتَ الْواحِدُ بِلا شَرِيك ، وَالْمَلِكُ بِلا تَمْلِيكٍ ، لا تُضَادُّ فِي حُكْمِكَ ، وَلا تُنازَعُ فِي مُلْكِكَ . أَسْأَلُكَ أَنْ تُصَلِّىَ عَلَى مُحَمَّدٍ وَآلِهِ ، عَبْدِكَ وَرَسُولِكَ ، وَأَنْ تُوزِعَنِي مِنْ شُكْرِ نُعْمَاكَ ما تَبْلُغُ بِي غَايَةَ رِضَاكَ ، وَأَنْ تُعِينَنِي عَلى طاعَتِكَ ، وَلُزُومِ عِبادَتِكَ ، وَاسْتِحْقاقِ مَثُوبَتِكَ بِلُطْفِ عِنايَتِكَ ، وَتَرْحَمَنِي ، وَتَصُدَّنِي [ وصُدَّني ] عَنْ مَعَاصِيكَ مَا أَحْيَيْتَنِي ، وَتُوَفِّقَنِي لِما يَنْفَعُنِي ما أَبْقَيْتَنِي ، وَأَنْ تَشْرَحَ بِكِتابِكَ صَدْرِي ، وَتَحُطَّ بِتِلاوَتِهِ وِزْرِي ، وَتَمْنَحَنِي السَّلامَةَ فِي دِينِي وَنَفْسِي ، وَلا تُوحِشَ بِي أَهْلَ أُنْسِي ، وَتُتِمَّ إحْسَانَكَ فِيما بَقِيَ مِنْ عُمُرِي كَما أَحْسَنْتَ فِيما مَضَى مِنْهُ يا أَرْحَمَ الرَّاحِمِينَ .",
+      "reference": "مفاتح الجنان"
+    },
+    {
+      "id": "dhikr-mvtyom1x",
+      "title": "دعاء يوم الجمعة",
+      "category": "أدعية قرآنية",
+      "text": "بِسْمِ اللهِ الرَّحْمنِ الرَّحِيمِ : اَلحَمْدُ للهِ الأَوَّلِ قَبْلَ الإِنْشاءِ وَالإِحْياءِ وَالآخِرِ بَعْدَ فَناءِ الأَشْياءِ ، العَلِيمِ الَّذِي لا يَنْسَى مَنْ ذَكَرَهُ وَلا يَنْقُصُ مَنْ شَكَرَهُ وَلا يَخِيبُ مَنْ دَعاهُ وَلا يَقْطَعُ رَجاءَ مَنْ رَجاهُ . اَللّهُمَّ إِنِّي أُشْهِدُكَ وَكَفى بِكَ شَهِيداً ، وَأُشْهِدُ جَمِيعَ مَلائِكَتِكَ وَسُكَّانَ سَمَاواتِكَ وَحَمَلَةَ عَرْشِكَ ، وَمَنْ بَعَثْتَ مِنْ أَنْبِيائِكَ وَرُسُلِكَ ، وَأَنْشَأْتَ مِنْ أَصْنافِ خَلْقِكَ ـ أَنِّي أَشْهَدُ أَنَّكَ أَنْتَ الله لا إِلهَ إِلاّ أَنْتَ وَحْدَكَ لاشَرِيكَ لَكَ وَلا عَدِيلَ ، وَلا خُلْفَ لِقَوْلِكَ وَلا تَبْدِيلَ ، وَأَنَّ مُحَمَّداً ـ صَلَّى الله عَلَيْهِ وَآلِهِ ـ عَبْدُكَ وَرَسُولُكَ أَدّى ماحَمَّلْتَهُ إِلى العِبادِ وَجاهَدَ فِي الله ـ عَزَّ وَجلَّ ـ حَقَّ الجِهادِ ، وَأَنَّهُ بَشَّرَ بِما هُوَ حَقٌ مِنَ الثَّوابِ ، وَأَنْذَرَ بِما هُوَ صِدْقٌ مِنَ العِقابِ . اَللّهُمَّ ثَبِّتْنِي عَلى دِينِكَ ما أَحْيَيْتَنِي ، وَلاتُزِغْ قَلْبِي بَعْدَ إِذْ هَدَيْتَنِي ، وَهَبْ لِي مِنْ لَدُنْكَ رَحْمَةً إِنَّكَ أَنْتَ الوَهّابُ ، صَلِّ عَلى مُحَمَّدٍ وَعَلى آل مُحَمَّدٍ ، وَاجْعَلْنِي مِنْ أَتْباعِهِ وَشِيعَتِهِ ، وَاحْشُرْنِي فِي زُمْرَتِهِ ، وَوَفِّقْنِي لِأَداءِ فَرْضِ الجُمُعاتِ ، وَما أَوْجَبْتَ عَلَيَّ فِيها مِنْ الطّاعاتِ ، وَقَسَمْتَ لِأَهْلِها مِنَ العَطاءِ فِي يَوْمِ الجَزاءِ . إِنَّكَ أَنْت‌َ العَزِيزُ الحَكِيمُ .",
+      "reference": "مفاتح الجنان"
+    },
+    {
+      "id": "dhikr-mvtyjq1k",
+      "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الخميس",
+      "category": "أدعية قرآنية",
+      "text": "دُعاء يوم الخميس من أدعية الأسبوع للإمام السجاد (عليه السلام) أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. ويبتدأ بالتحميد لله تعالى ويطلب منه تعالى أن لا يفجعه بالمعاصي فيه وفي غيره وأن يصرف عنه شرور الأيام والليالي وأن يرزقه خير اليوم وخير الأيام التي تليه ويطلب من الله في الخميس خمسا: سلامة يقوى بها على الطاعة وعبادة يستحق بها جزيل الثواب وسعة من الرزق الحلال والأمن من مواقف الخوف والدخول في حصن الله من الهموم والغموم.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ الَّذي أذهَبَ اللَّيلَ مُظلِماً بِقُدرَتِهِ، وَجاءَ بِالنَّهارِ مُبصِراً بِرَحمَتِهِ، وَكَساني ضيائَهُ وَأنا في نِعمَتِهِ. اللهُمَّ فَكَما أبقَيتَني لَهُ فَأبقِني لأمثالِهِ، وَصَلِّ عَلى النَّبيّ مُحَمَّدٍ وَآلِهِ، وَلا تَفجَعني فيهِ وَفي غَيرِهِ مِنَ اللَّيالي وَالأيامِ بِارتِكابِ المَحارِمِ وَاكتِسابِ المَآثِمِ، وَارزُقني خَيرَهُ وَخَيرَ ما فيهِ وَخَيرَ ما بَعدَهُ، وَاصرِف عَنّي شَرَّهُ وَشَرَّ ما فيهِ وَشَرَّ ما بَعدَهُ. اللهُمَّ إنّي بِذِمَّةِ الإسلامِ أتَوَسَّلُ إلَيكَ، وَبِحُرمَةِ القُرآنِ أعتَمِدُ عَلَيكَ، وَبِمُحَمَّدٍ المُصطَفى (صلى الله عليه وآله) أستَشفِعُ لَدَيكَ، فَاعرِفِ اللهُمَّ ذِمَّتي الَّتي رَجَوتُ بِها قضاء حاجَتي، يا أرحَمَ الرَّاحِمينَ. اللهُمَّ اقضِ لي في الخَميسِ خَمساً: لا يَتَّسِعُ لَها إلاّ كَرَمُكَ، وَلا يُطيقُها إلاّ نِعَمُكَ: سَلامَةً أقوى بِها عَلى طاعَتِكَ، وَعِبادَةً أستَحِقُّ بِها جَزيلَ مَثوبَتِكَ، وَسَعَةً في الحالِ مِنَ الرّزقِ الحَلالِ، وَأن تُؤمِنَني في مَواقِفِ الخَوفِ بِأمنِكَ، وَتَجعَلَني مِن طَوارِقِ الهُمومِ وَالغُمومِ في حِصنِكَ، وَصَلِّ عَلى مُحمَّدٍ وَآلِ مُحَمَّدٍ، وَاجعَل تَوَسُّلي بِهِ شافِعاً يَومَ القيامة نافِعاً، إنَّكَ أنتَ أرحَمُ الرَّاحِمينَ.",
+      "reference": "مفاتح الجنان"
+    },
+    {
+      "id": "dhikr-mvtyiwro",
+      "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الأربعاء",
+      "category": "أدعية قرآنية",
+      "text": "دُعاء يوم الأربعاء، من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. ويبتدأ بالتحميد لله (تعالى) ويبين جانبا من الصفات الإلهية كـ المحيي والمميت والشافي والمعافي وغيرها ثم يشتكي ويتضرع إلى الله من تفريطه وزلاته ثم يطلب في الأربعاء أربعا: قوة في طاعة الله، ونشاطا في عبادة الله، ورغبة في ثواب الله وزهدا في أليم عقاب الله.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ الَّذي جَعَلَ اللّيلَ لِباساً وَالنَّومَ سُباتاً، وَجَعَلَ النَّهارَ نُشوراً، لَكَ الحَمدُ أن بَعَثتَني مِن مَرقَدي وَلَو شِئتَ جَعَلتَهُ سَرمَداً، حَمداً دائِماً لا يَنقَطِعُ أبَداً وَلا يُحصي لَهُ الخَلائِقُ عَدَداً. اللهُمَّ لَكَ الحَمدُ أن خَلَقتَ فَسَوَّيتَ وَقَدَّرتَ وَقَضَيتَ وَأمَتَّ وَأحيَيتَ وَأمرَضتَ وَشَفَيتَ وَعافَيتَ وَأبلَيتَ، وَعَلى العَرشِ استَوَيتَ وَعَلى المُلكِ احتَوَيتَ. أدعوكَ دُعاءَ مَن ضَعُفَت وَسيلَتُهُ وَانقَطَعَت حيلَتُهُ وَاقتَرَبَ أجَلُهُ وَتَدانى في الدُّنيا أمَلُهُ، وَاشتَدَّت إلى رَحمَتِكَ فاقَتُهُ وَعَظُمَت لِتَفريطِهِ حَسرَتُهُ وَكَثُرَت زَلَّتُهُ وَعَثرَتُهُ وَخَلُصَت لِوَجهِكَ تَوبَتُهُ. فَصَلِّ عَلى مُحَمَّدٍ خاتَمِ النَّبيّينَ وَعَلى أهلِ بَيتِهِ الطَّيِّبينَ الطَّاهِرينَ، وَارزُقني شَفاعَةَ مُحَمَّدٍ (صلى الله عليه وآله)، وَلا تَحرِمني صُحبَتَهُ إنَّكَ أنتَ أرحَمُ الرّاحِمينَ. اللهُمَّ اقضِ لي في الأربِعاءِ أربَعاً: اجعَل قوَّتي في طاعَتِكَ، وَنَشاطي في عِبادَتِكَ، وَرَغبَتي في ثَوابِكَ، وَزُهدي فيما يوجِبُ لي أليمَ عِقابِكَ، إنَّكَ لَطيفٌ لِما تَشاءُ.",
+      "reference": "مفاتح الجنان"
+    },
+    {
+      "id": "dhikr-mvtyhnp4",
+      "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الثلاثاء",
+      "category": "أدعية قرآنية",
+      "text": "دُعاء يوم الثلاثاء، من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. ويبتدأ بالتحميد لله (تعالى) والاستعاذة من شر النفس الأمارة والفجار والسلاطين والأعداء ثم يتمنى أن يكون في عداد جند الله الغالبون وحزب الله المفلحون وأولياء الله الذين لا خوف عليهم ولا هم يحزنون ثم يطلب صلاح دينه وإصلاح آخرته ثم يصلي على النبي وآله (عليهم السلام).\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ وَالحَمدُ حَقُهُ كَما يَستِحِقُّهُ حَمداً كَثيراً، وَأعوذُ بِهِ مِن شَرِّ نَفسي ؛ إنَّ النَّفسَ لأمّارَةٌ بِالسّوءِ إلاّ ما رَحِمَ رَبّي، وَأعوذُ بِهِ مِن شَرِّ الشَّيطانِ الَّذي يَزيدُني ذَنباً إلى ذَنبي، وَاحتَرِزُ بِهِ مِن كُلِّ جَبّارٍ فاجِرٍ، وَسُلطانٍ جائِرٍ، وَعَدوٍ قاهِرٍ. اللهُمَّ اجعَلني مِن جُندِكَ فَإنَّ جُندَكَ هُمُ الغالِبونَ، وَاجعَلني مِن حِزبِكَ فَإنَّ حِزبَكَ هُمُ المُفلِحونَ، وَاجعَلني مِن أوليائِكَ فَإنَّ أوليائكَ لا خَوفٌ عَلَيهِم وَلاهُم يَحزَنون. اللهُمَّ أصلِـح لي ديني فَإنَّهُ عِصمَةُ أمري، وَأصلِـح لي آخِرَتي فَإنَّها دارُ مَقَرّي وَإلَيها مِن مُجاوَرَةِ اللئامِ مَفَرّي، وَاجعَل الحياةَ زيادَةً لي في كُلِّ خَيرٍ وَالوَفاةَ راحَةً لي مِن كُلِّ شَرٍ اللهُمَّ صَلِّ عَلى مُحَمَّدٍ خاتَمِ النَّبيّينَ وَتَمامِ عِدَّةِ المُرسَلينَ، وَعَلى آلِهِ الطَّيِّبينَ الطَّاهِرينَ وَأصحابِهِ المُنتَجَبينَ، وَهَب لي في الثُّلاثاءِ ثَلاثاً: لاتَدَع لي ذَنباً إلاّ غَفَرتَهُ، وَلا غَمّاً إلاّ أذهَبتَهُ، وَلا عَدوّاً إلاّ دَفَعتَهُ. بِبِسمِ الله خَيرِ الأَسْماءِ، بِسمِ الله رَبِّ الأرضِ وَالسَّماء أستَدفِعُ كُلَّ مَكروهٍ أوَّلُهُ سَخَطُهُ، وَأستَجلِبُ كُلَّ مَحبوبٍ أوَّلُهُ رِضاهُ، فَاختِم لي مِنكَ بِالغُفرانِ يا وَليَّ الإحسانِ.",
+      "reference": "مفاتيح الجنان"
+    },
+    {
+      "id": "dhikr-mvtygili",
+      "title": "مفاتيح الجنان » أعمال أيام الأسبوع » دُعاء يوم الاثنين",
+      "category": "أدعية قرآنية",
+      "text": "دُعاء يوم الاثنين من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. يبتدأ بالتحميد لله (تعالى) والثناء عليه جل ثناؤه وأنه هو الذي تنقاد له الجبابرة لهيبته ومن خشيته وعظمته ثم يطلب الصلاح والفلاح والنجاح لجميع ساعات يومه ويستجير من الفزع والجزع والوجع ويستغفر الله من النذور والوعود والمظالم التي لم يخرج منها ويطلب من الله أن يرضيهم هو من فضله.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nالحَمدُ للهِ الَّذي لَم يُشهِد أحَداً حينَ فَطَرَ السَّماواتِ وَالأرضَ، وَلا اتَّخَذَ مُعيناً حينَ بَرَأ النَّسَماتِ. لَم يُشارَك في الإلهيَّةِ، وَلَم يُظاهَر في الوَحدانِيَّةِ. كَلَّتِ الألسُنُ عَن غايَةِ صِفَتِهِ، وَالعُقولُ عَن كُنهِ مَعرِفَتِهِ، وَتَواضَعَتِ الجَبابِرَةُ لِهَيبَتِهِ، وَعَنَتِ الوُجوهُ لِخَشيَتِهِ، وَانقادَ كُلُّ عَظيمٍ لِعَظَمَتِهِ.\nفَلَكَ الحَمدُ مُتَواتِراً مُتَّسِقاً ومُتَوالياً مُستَوسِقاً وَصَلَواتُهُ عَلى رَسولِهِ أبَداً وَسَلامُهُ دائِماً سَرمَداً.\nاللهُمَّ اجعَل أوَّلَ يَومي هذا صَلاحاً وَأوسَطَهُ فَلاحاً وَآخِرَهُ نَجاحاً، وَأعوذُ بِكَ مِن يَومٍ أوَّلُهُ فَزَعٌ، وَأوسَطُهُ جَزَعٌ وَآخِرُهُ وَجَعٌ. اللهُمَّ إنّي أستَغفِرُكَ لكلّ نَذرٍ نَذَرتُهُ وَكُلِّ وَعدٍ وَعَدتُهُ، وَكُلِّ عَهدٍ عاهَدتُهُ ثمّ لَم أفِ بِهِ، وَأسألُكَ في مَظالِمِ عِبادِكَ عِندي فَأيُّما عَبدٍ مِن عَبيدِكَ أو أمَةٍ مِن إمائِكَ كانَت لَهُ قِبَلي مَظلِمَةٌ ظَلَمتُها إياهُ في نَفسِهِ، أو في عِرضِهِ أو في مالِهِ أو في أهلِهِ وَوُلْدِهِ، أو غيبَةٌ اغتَبتُهُ بِها، أو تَحامُلٌ عَلَيهِ بِمَيلٍ، أو هَوَىً، أو أنَفَةٍ أو حَميَّةٍ، أو رياءٍ أو عَصَبيَّةٍ، غائِباً كانَ أو شاهِداً، وحَياً كانَ أو مَيِّتاً، فَقَصُرَت يَدي وَضاقَ وُسعي عَن رَدِّها إلَيهِ والتَحَلُّلِ مِنهُ، فَأسألُكَ يا مَن يَملِكُ الحاجاتِ وَهي مُستَجيبَةٌ لِمَشيئَتِهِ وَمُسرِعَةٌ إلى إرادَتِهِ أن تُصَلِّيَ عَلى مُحَمَّدٍ وَآلِ مُحَمَّدٍ وَأن تُرضيَهُ عَنّي بِما شِئتَ، وَتَهَبَ لي مِن عِندِكَ رَحمَةً إنَّهُ لا تَنقُصُكَ المَغفِرَةُ ولا تَضُرُّكَ المَوهِبَةُ، يا أرحَمَ الرَّاحِمينَ.\nاللهُمَّ أولِني في كُلِّ يَومٍ اثنينِ نِعمَتَينِ مِنكَ ثِنتَينِ: سَعادَةً في أوَّلِهِ بِطاعَتِكَ، وَنِعمَةً في آخِرِهِ بِمَغفِرَتِكَ، يا مَن هُوَ الإلهُ وَلا يَغفِرُ الذُّنوبَ سِواهُ.",
+      "reference": "مفاتيح الجنان"
+    },
+    {
+      "id": "dhikr-mvtyeyej",
+      "title": "دُعاء يوم الأحد",
+      "category": "أدعية قرآنية",
+      "text": "دُعاء يوم الأحد، من أدعية الأسبوع للإمام السجاد (عليه السلام)، أورده الشيخ عباس القمي في مفاتيح الجنان، وهو متوفر في موقع السراج. يبدأ بالثناء على الله (تعالى) والاستجارة بعفوه ورضوانه من الظلم والتعدي والأحزان المتتابعة ومن مصائب الدهر ومن انتهاء مهلة الحياة قبل الاستعداد للآخرة ثم يرغب إلى الله في العافية والسلامة والابتعاد عن وساوس الشيطان والسلطان وقبول الصلاة والعبادات وتجنب الشرك والإلحاد والصلاة على النبي محمد وآله الأطهار.\n\nبِسمِ الله الرَّحمنِ الرَّحيمِ\nبِسمِ الله الَّذي لا أرجو إلاّ فَضلَهُ، وَلا أخشى إلاّ عَدلَهُ، وَلا أعتَمِدُ إلاّ قَولَهُ، وَلا اُمسِكُ إلاّ بِحَبلِهِ. بِكَ أستَجيرُ يا ذا العَفوِ وَالرِّضوانِ مِن الظُّلمِ وَالعُدوانِ، وَمِن غِيَرِ الزَّمانِ، وَتواتُرِ الأحزانِ، وَطوارِقِ الحَدَثانِ، وَمِن انقضاء المُدَّةِ قَبلَ التَّأهُبِ وَالعُدَّةِ. وَإياكَ أستَرشِدُ لِما فيهِ الصَّلاحُ وَالإصلاحُ، وَبِكَ أستَعينُ فيما يَقتَرِنُ بِهِ النَّجاحُ وَالإنجاحُ، وَإياكَ أرغَبُ في لِباسِ العافيَةِ وَتَمامِها وَشُمولِ السَّلامَةِ وَدَوَامِها، وأعوذُ بِكَ يا رَبِّ مِن هَمَزاتِ الشَّياطينِ، وَأحتَرِزُ بِسُلطانِكَ مِن جَورِ السَّلاطينِ. فَتَقَبَّل ما كانَ مِن صَلاتي وَصَومي، وَاجعَل غَدي وَما بَعدَهُ أفضَلَ مِن ساعَتي وَيَومي، وَأعِزَّني في عَشيرَتي وَقَومي، وَاحفَظني في يَقظَتي وَنَومي، فَأنتَ اللهُ خَيرٌ حافِظاً وَأنتَ أرحَمُ الرّاحِمينَ.\nاللهُمَّ إنّي أبرأُ إلَيكَ في يَومي هذا وَما بَعدَهُ مِنَ الآحادِ مِنَ الشِّركِ وَالإلحادِ، وَاُخلِصُ لَكَ دُعائي تَعَرُّضاً لِلإجابَةِ، وَاُقيمُ عَلى طاعَتِكَ رَجاءً لِلإثابَةِ، فَصَلِّ عَلى مُحَمَّدٍ خَيرِ خَلقِكَ الدَّاعي إلى حَقِّكَ، وَأعِزَّني بِعِزِّكَ الَّذي لا يُضامُ، وَاحفَظني بِعَينِكَ الَّتي لا تَنامُ، وَاختِم بِالانقِطاعِ إلَيكَ أمري وَبِالمَغفِرَةِ عُمري، إنَّكَ أنتَ الغَفورُ الرَّحيمُ.",
+      "reference": "مفاتح الجنان"
+    },
+    {
+      "id": "dhikr-mvtls9hv",
+      "title": "من الأذكار المستحبة يوميا",
+      "category": "أذكار يومية",
+      "text": "💢من الأذكار المستحبة يوميا 💢\n\n🔴 قول 100 مرة 🔴\n\n1⃣ ﻻ حول و ﻻ قوة اﻻ بالله\n🍓عن الصادق (ع) : رفع الله بها عنه سبعين نوعا من البﻻء ، ايسرهم الهم و لم يصبه الفقر\n\n2⃣ ﻻ اله إﻻ الله الملك الحق المببن\n🍓عن الرسول (ص) : كان له امان من الفقر و أمن من وحشة القبر، و استجلب الغنى و فتحت له ابواب الجنة\n\n3⃣ سبحان الله و الحمد لله و ﻻ اله اﻻ الله و الله اكبر\n🍓عن الصادق (ع) : حرم الله جسده على النار.\n\n4⃣ سبحان الله\n5⃣ الحمدلله\n6⃣ الله اكبر\n7⃣ ﻻ اله اﻻ الله\n\n🍓عن الرسول (ص) : من سبح الله مئة مرة كل يوم كان أفضل ممن ساق مئة بدنة ( ناقة او بقرة ) الى بيت الله الحرام و من حمد الله مئة تحميدة كان أفضل ممن اعتق مئة عبد و من كبر الله مئة تكبيرة كان افضل ممن حمل مئة فرس في سبيل الله بسروجها و لجمها ( حبل او عصا تدهل في فم الدابة ) و من هلل الله مئة تهليلة كان افضل الناس عمﻻ اﻻ من قال اكثر من هذا.\n\n🔵 قول 10 مرات 🔵\n\n1⃣ التوحيد\n🍓عن الرسول (ص) : \"من قرأ التوحيد كل يوم عشر مرات لم يدركه في ذلك اليوم ذنب و ان جهد الشيطان\"\n\n2⃣ \"بسم الله الرحمن الرحيم ، ﻻ حول و ﻻ قوة اﻻ بالله العلي العظيم \"\n🍓عن الرسول (ص) خرج من ذنوبه كيوم ولدته أمه و دفع عنه سبعين بابا من البﻻء ، منها الجنون و الجذام و البرص و الفالج و وكل الله تعالى به الف ملك يستغفرون له\n\n⚪ قول 7 مرات ⚪\n\n1⃣ \"أسأل الله الجنة و اعوذ بالله من النار\" اﻻ قالت النار يا رب أعذه\"\n🍓عن الصادق (ع) : ما من عبد يقول ذلك كل يوم سبع مرات اﻻ قالت النار يا رب أعذه\n\n2⃣\"الحمد لله على كل نعمة كانت او هي كائنة\"\n🍓عن الصادق (ع) فقد ادى شكر ما مضى و شكر ما بقي.\n\n☑عن الصادق (ع) : ما من مؤمن يستغفر الله، بهذا الاستغفار، اﻻ غفر الله له \" استغفر الله الذي ﻻ اله اﻻ هو الحي القيوم بديع السماوات و الارض ذو الجﻻل و الاكرام و أسأله ان يتوب علي\"\n\n☑عن الصادق (ع) : من قال كل يوم خمسا و عشرين مرة : \"اللهم اغفر للمؤمنين و المؤمنات و المسلمين و المسلمات\"\n🍓كتب الله له بعدد كل مؤمن مضى و كل مؤمن بقي الى يوم القيامة حسنة و محا عنه سيئة و رفع له درجة\n\n☑ عن الصادق (ع) : قال الرسول (ص) من قال في كل يوم خمس عشرة مرة : \" ﻻ اله اﻻ الله حقا حقا ، ﻻ اله اﻻ الله ايمانا و تصديقا ، ﻻ اله اﻻ الله عبودية و رقا \"\n🍓أقبل الله عليه بوجهه فلم يصرف عنه حتى يدخل الجنة\n\n📚 مفاتيح الجنان 📚\n\n✨ليس من الضروري القيام بالاعمال كلها و لكن حاولوا ان تواظبوا على بعضها فإن اجرها عظيم جدا ✨",
+      "reference": ""
+    }
+  ],
+  "removed": []
 }
