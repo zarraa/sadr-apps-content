@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "muqtada-library",
-  "updatedAt": "2026-12-13T08:13:19.736780Z",
+  "updatedAt": "2026-12-13T08:25:22.530775Z",
   "hero": null,
   "gallery": [
     {
@@ -679,9 +679,9 @@
   ],
   "items": [
     {
-      "id": "test-notify-20261213",
+      "id": "test-notify-20261213-b",
       "type": "statement",
-      "title": "خبر تجريبي لاختبار الإشعارات",
+      "title": "خبر تجريبي ثانٍ لاختبار الإشعارات",
       "date": "2026-12-13",
       "topics": [],
       "summary": "هذا خبر تجريبي لاختبار الإشعارات وسيُحذف بعد دقائق.",
