@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "app": "muqtada-library",
-  "updatedAt": "2026-12-13T08:01:09.640804Z",
+  "updatedAt": "2026-12-13T08:13:19.736780Z",
   "hero": null,
   "gallery": [
     {
@@ -678,6 +678,16 @@
     }
   ],
   "items": [
+    {
+      "id": "test-notify-20261213",
+      "type": "statement",
+      "title": "خبر تجريبي لاختبار الإشعارات",
+      "date": "2026-12-13",
+      "topics": [],
+      "summary": "هذا خبر تجريبي لاختبار الإشعارات وسيُحذف بعد دقائق.",
+      "summaryIsEditorial": true,
+      "status": "verified"
+    },
     {
       "id": "auto-2026-12-06-tweet-2129657816",
       "type": "statement",
